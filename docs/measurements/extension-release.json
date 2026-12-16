@@ -1,19 +1,26 @@
 {
-  "at": "2026-12-16T15:42:53.499987+00:00",
+  "at": "2026-12-16T15:51:24.748Z",
   "file": "website/public/downloads/VEYL-Extension-0.2.0.zip",
   "version": "0.2.0",
   "extensionId": "hgkkkmginklcdbfinfkkbnomdpingoic",
-  "bytes": 14806982,
-  "sha256": "5897996d0eb0a7fc902e39e1977467c93ee6c0ca4c72f17a053b0c8bb0e7bfe1",
+  "bytes": 14807290,
+  "sha256": "52afb2b9df6c6840cdd2d2a575b89d7ad707195a8a91fcc94a719527e5bd2001",
   "zipValidation": "passed",
   "tests": {
     "unit": 15,
-    "browser": 8,
+    "browser": 9,
     "website": 8
   },
   "nativeIntegration": false,
   "realMeetingValidation": "not performed by this task; local WebRTC fixtures only",
   "desktopApplication": false,
   "runtimeDependencies": ["@mediapipe/tasks-vision"],
-  "website": "isolated Angular static build, no extension/model compilation"
+  "website": "isolated Angular static build, no extension/model compilation",
+  "demoLayoutVerification": {
+    "passed": true,
+    "viewports": [1280, 900, 640, 390],
+    "scope": "Fresh installed-extension regression for scoped demo CSS, stacked controls, panel containment, button heights, responsive widths and minimize/restore. During main conflict resolution: production extension/website builds, 15 unit tests, all 9 extension browser tests and 2 website route/download smoke tests passed."
+  },
+  "mergeVerifiedAt": "2026-12-16T16:11:21.631759+00:00",
+  "websiteSmokeTests": 2
 }

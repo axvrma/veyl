@@ -1,5 +1,6 @@
 #snap-vanish-studio {
   all: initial;
+  display: block;
   position: fixed;
   right: 20px;
   bottom: 20px;
@@ -41,6 +42,7 @@
   background: transparent;
 }
 #snap-vanish-studio .sv-body {
+  display: block;
   padding: 0 16px 14px;
 }
 #snap-vanish-studio p {

@@ -7,53 +7,56 @@ body {
     BlinkMacSystemFont,
     sans-serif;
 }
-main {
-  max-width: 850px;
-  margin: 65px auto 0;
-  padding: 0 375px 50px 35px;
-  min-width: 900px;
+.local-demo {
+  box-sizing: border-box;
+  width: min(100%, 1200px);
+  margin: 60px auto 0;
+  padding: 0 390px 50px 32px;
 }
-h1 {
-  font-size: 42px;
+.local-demo h1 {
+  font-size: clamp(30px, 4vw, 42px);
   line-height: 1.1;
-  letter-spacing: -2px;
+  letter-spacing: -1.5px;
   max-width: 500px;
 }
-.eyebrow {
+.local-demo .eyebrow {
   font-size: 11px;
   letter-spacing: 2px;
   color: #b69ae9;
 }
-main > p {
+.local-demo > p {
   color: #b3a8c1;
   max-width: 620px;
 }
-section {
+.local-demo .call-preview {
   background: #1b1823;
   border: 1px solid #38303f;
   border-radius: 16px;
   overflow: hidden;
   max-width: 640px;
 }
-video {
+.local-demo video {
   width: 100%;
   aspect-ratio: 16/9;
   background: #050507;
   display: block;
 }
-section div {
+.local-demo .call-status {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
+  gap: 8px 16px;
   padding: 15px;
   font-size: 12px;
   color: #c7b5dc;
 }
-.actions {
+.local-demo .actions {
   display: flex;
+  flex-wrap: wrap;
   gap: 12px;
   margin: 18px 0;
 }
-button {
+.local-demo button {
   padding: 11px 18px;
   background: #ad91e2;
   border: 0;
@@ -62,10 +65,33 @@ button {
   color: #170e24;
   cursor: pointer;
 }
-.help {
+.local-demo button:focus-visible {
+  outline: 2px solid #dac4ff;
+  outline-offset: 3px;
+}
+.local-demo .help {
   font-size: 12px;
   line-height: 1.8;
 }
-#error {
+.local-demo #error {
   color: #e6a8ac;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 900px) {
+  .local-demo {
+    max-width: 688px;
+    margin-top: 32px;
+    padding: 0 24px 24px;
+  }
+  /* Keep the real controls in normal flow below the demo at narrow/zoomed widths. */
+  html #snap-vanish-studio {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: calc(100% - 48px);
+    max-width: 640px;
+    max-height: none;
+    margin: 0 auto 32px;
+    box-sizing: border-box;
+  }
 }

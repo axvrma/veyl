@@ -2,10 +2,10 @@
   "name": "VEYL",
   "version": "0.2.0",
   "file": "VEYL-Extension-0.2.0.zip",
-  "bytes": 14806982,
-  "sha256": "5897996d0eb0a7fc902e39e1977467c93ee6c0ca4c72f17a053b0c8bb0e7bfe1",
+  "bytes": 14807290,
+  "sha256": "52afb2b9df6c6840cdd2d2a575b89d7ad707195a8a91fcc94a719527e5bd2001",
   "extensionId": "hgkkkmginklcdbfinfkkbnomdpingoic",
-  "preparedAt": "2026-12-16T15:35:30.057Z",
+  "preparedAt": "2026-12-16T15:51:24.748Z",
   "installation": "Extract the ZIP, enable Developer mode at chrome://extensions, select Load unpacked, then choose the extracted folder.",
   "compatibility": "Google Meet and Teams Web are experimental. Authenticated meeting validation pending. Native apps unsupported."
 }

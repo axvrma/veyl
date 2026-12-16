@@ -1,5 +1,5 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
@@ -8,14 +8,14 @@
     <link rel="stylesheet" href="studio.css" />
   </head>
   <body>
-    <main>
-      <p class="eyebrow">SNAP VANISH · BROWSER EXTENSION</p>
+    <main class="local-demo">
+      <p class="eyebrow">VEYL · BROWSER EXTENSION</p>
       <h1>Your next disappearing act.</h1>
       <p>
         Try a browser call locally. Nothing on this page joins a meeting, records media, or sends it
         to anyone.
       </p>
-      <section>
+      <section class="call-preview">
         <video
           id="received"
           aria-label="Simulated call receiving processed video"
@@ -23,7 +23,7 @@
           muted
           playsinline
         ></video>
-        <div>
+        <div class="call-status">
           <span id="call-state">Not connected</span>
           <span id="audio-state">Microphone level: —</span>
         </div>
@@ -33,9 +33,8 @@
         <button id="disconnect">Disconnect</button>
       </div>
       <p class="help">
-        1. Enable VEYL in the panel. 2. Capture an empty room. 3. Connect this simulated
-        call. 4. Vanish and reappear. This is the outgoing stream a supported call tab would
-        receive.
+        1. Enable VEYL in the panel. 2. Capture an empty room. 3. Connect this simulated call. 4.
+        Vanish and reappear. This is the outgoing stream a supported call tab would receive.
       </p>
       <p id="error" role="alert"></p>
     </main>
