@@ -8,9 +8,7 @@ No sustained browser memory budget, end-to-end meeting latency, quantified snap 
 
 ## Historical evidence
 
-`measurements/legacy-desktop/` preserves raw numeric/status evidence from the former 0.1.0 desktop/native prototype. It does not describe the current extension. The old native transport benchmark is no longer a shipping code path. The earlier user-reported physical snap success belongs to the desktop candidate.
-
-The old physical monitoring session lasted 3,600 seconds but contained 37 stopped samples out of 120; its original completion flag was insufficient. The raw report’s postRunAudit marks that continuous capture did not pass. The old synthetic run was incomplete at approximately 1,714 seconds. Old physical footprints (622 MB CPU / 676 MB GPU across Electron processes) exceeded the original target. None is a passing extension-hour, memory or meeting-output result.
+Earlier desktop/native measurements remain in Git history at commit `9f4ca7f`. They are not extension performance evidence. That prototype’s physical monitoring session included stopped samples, its synthetic run was incomplete, and its memory measurements exceeded target; none establishes a passing extension-hour, memory or meeting-output result. Obsolete reports were removed from the active tree during the extension-only cleanup.
 
 ## Real browser capture probe
 

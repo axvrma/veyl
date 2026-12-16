@@ -22,6 +22,10 @@ GPU textures hold the live video, smoothed R8 mask and averaged clean plate. Cal
 
 A shared sample processor runs in an AudioWorklet. If site policy blocks the worklet module, a local ScriptProcessor fallback uses the same gate and transient detector. It never sends audio to physical speakers. Both transitions and invisibility close the gate; acoustic analysis remains active. The engine receives audio-processing pulses while the document is hidden because requestAnimationFrame alone pauses in background tabs. Output canvas frames are explicitly requested after drawing. Background behavior needs sustained validation in actual call services and browser power modes.
 
-## Remaining desktop boundary
+## Source and build boundary
 
-The Electron/Angular studio is a local preview of the shared engine. Its bridge exposes only permissions, app preferences, diagnostics and fixed actions. Native camera IPC, Swift/C driver sources, activation helpers, signing tooling and virtual-audio routing have been removed. Browser calls require only the extension. Electron sandbox/context isolation, restrictive CSP and remote-request blocking remain.
+`src/extension` owns the content scripts, per-tab controls, extension-origin vision bridge, popup and local demo. `src/engine` owns browser-only capture, audio, state/gesture logic and graphics. The engine receives explicit capture/worker/audio dependencies; it has no desktop defaults or platform bridge. Camera and microphone failures stop processing.
+
+`pnpm build` type-checks browser source, verifies the checked-in model manifest, compiles JavaScript into `dist/extension`, and copies the pinned dependency’s WASM alongside the model/static assets. Builds never rewrite expected model hashes. `pnpm package` reads the built manifest version and creates the matching ZIP. Former Electron/Angular source, dependencies, application packaging and desktop scripts are removed.
+
+Browser tests share a fresh-profile fixture and a generated tone with deterministic cleanup. The original GPU pixel, cancellation/restart and permission/warm-up/watchdog checks now run in the browser suite. No test needs a desktop executable or application installer.

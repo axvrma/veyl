@@ -4,7 +4,7 @@ A Manifest V3 extension for Chrome. Initial target sites: Google Meet, Teams Web
 
 ## Install locally
 
-1. Build with `pnpm extension:build`, or unzip the provided extension archive.
+1. Build with `pnpm build`, or unzip the provided extension archive.
 2. Open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked**, and select `dist/extension` (or the unzipped folder containing `manifest.json`).
 3. Reload any already-open supported meeting tabs. Open the extension’s toolbar popup to show its controls, or try the local demo.
 4. Each supported tab first waits for your choice: **Enable for this tab** or **Use regular camera**. Early pre-join camera requests are queued until that choice, so an already-cached raw preview cannot bypass the effect. Enable Snap Vanish **before joining**. Allow camera/microphone access. Choose physical inputs before enabling.

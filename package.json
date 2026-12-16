@@ -2,97 +2,40 @@
   "name": "snap-vanish",
   "version": "0.2.0",
   "private": true,
-  "description": "Local browser-call effects for Teams Web and Google Meet, with a desktop preview studio.",
+  "description": "Local browser-call effects for Teams Web and Google Meet.",
   "author": "Snap Vanish",
   "license": "MIT",
-  "main": "out/main/index.js",
   "type": "module",
   "engines": {
     "node": "^24.15.0"
   },
   "packageManager": "pnpm@10.32.1",
   "scripts": {
-    "dev": "electron-vite dev",
-    "build": "pnpm models && tsc --noEmit && electron-vite build",
-    "preview": "electron-vite preview",
+    "build": "pnpm typecheck && node scripts/build-extension.mjs",
+    "package": "pnpm build && node scripts/package-extension.mjs",
+    "models": "node scripts/prepare-models.mjs",
+    "extension:build": "pnpm build",
+    "extension:package": "pnpm package",
+    "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:e2e": "playwright test",
-    "package": "pnpm build && electron-builder --mac dmg --arm64",
-    "models": "node scripts/prepare-assets.mjs",
-    "soak": "node scripts/soak.mjs",
-    "typecheck": "tsc --noEmit",
-    "format": "prettier --write \"src/**/*.{ts,css,html}\" \"tests/**/*.ts\" \"scripts/*.mjs\" \"*.ts\" \"*.json\" \"*.md\" \"docs/*.md\"",
-    "benchmark:memory": "node scripts/measure-memory.mjs",
-    "extension:build": "pnpm models && node scripts/build-extension.mjs",
-    "extension:package": "pnpm extension:build && node scripts/package-extension.mjs",
-    "test:extension": "playwright test --config playwright.extension.config.ts"
+    "test:extension": "pnpm test:e2e",
+    "test:physical": "node scripts/check-extension-physical.mjs",
+    "format": "prettier --write \"src/**/*.{ts,css,html,json}\" \"tests/**/*.ts\" \"scripts/*.mjs\" \"*.ts\" \"*.json\" \"*.md\" \"docs/*.md\""
   },
   "dependencies": {
-    "@angular/common": "21.2.27",
-    "@angular/compiler": "21.2.27",
-    "@angular/core": "21.2.27",
-    "@angular/platform-browser": "21.2.27",
-    "@mediapipe/tasks-vision": "1.4.0",
-    "rxjs": "7.8.2",
-    "tslib": "2.8.1"
+    "@mediapipe/tasks-vision": "1.4.0"
   },
   "devDependencies": {
-    "@analogjs/vite-plugin-angular": "3.2.0",
-    "@angular/build": "21.2.27",
-    "@angular/compiler-cli": "21.2.27",
-    "@babel/core": "^7.29.20",
     "@playwright/test": "1.61.1",
-    "@types/babel__core": "^7.20.5",
     "@types/node": "24.12.0",
-    "electron": "45.7.0",
-    "electron-builder": "26.18.0",
-    "electron-vite": "6.0.0",
     "esbuild": "0.28.2",
     "prettier": "3.10.3",
     "typescript": "5.9.3",
-    "vite": "7.3.8",
     "vitest": "4.1.0"
-  },
-  "build": {
-    "appId": "com.snapvanish.app",
-    "productName": "Snap Vanish",
-    "directories": {
-      "output": "release"
-    },
-    "files": [
-      "out/**/*",
-      "package.json",
-      "!node_modules/**/*"
-    ],
-    "asarUnpack": [
-      "**/*.wasm",
-      "**/*.task",
-      "**/*.tflite"
-    ],
-    "mac": {
-      "target": [
-        {
-          "target": "dmg",
-          "arch": [
-            "arm64"
-          ]
-        }
-      ],
-      "category": "public.app-category.video",
-      "identity": null,
-      "extendInfo": {
-        "NSCameraUsageDescription": "Snap Vanish processes your camera locally to create cinematic effects.",
-        "NSMicrophoneUsageDescription": "Snap Vanish confirms finger snaps locally and gates processed audio for local preview."
-      },
-      "icon": "assets/icon.icns"
-    },
-    "dmg": {
-      "title": "Snap Vanish"
-    }
   },
   "pnpm": {
     "onlyBuiltDependencies": [
-      "electron",
       "esbuild"
     ]
   }

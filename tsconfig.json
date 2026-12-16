@@ -7,11 +7,9 @@
     "strict": true,
     "skipLibCheck": true,
     "esModuleInterop": true,
-    "experimentalDecorators": true,
     "useDefineForClassFields": false,
-    "types": ["node", "vite/client"],
+    "types": [],
     "noEmit": true
   },
-  "angularCompilerOptions": { "strictTemplates": true },
-  "include": ["src/**/*.ts", "electron.vite.config.ts"]
+  "include": ["src/**/*.ts"]
 }

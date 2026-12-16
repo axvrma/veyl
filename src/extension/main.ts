@@ -145,7 +145,7 @@ if (media?.getUserMedia) {
         baseUrl: base,
         capture,
         createWorker: this.bridge.createWorker,
-        audio: new AudioEngine(capture, true),
+        audio: new AudioEngine(capture),
       });
       this.engine.onUpdate = () => {
         if (!this.engine.active && !this.engine.loading && !this.starting && this.output)

@@ -1,10 +1,19 @@
 import { describe, expect, it } from 'vitest';
-import { readFileSync } from 'node:fs';
+import { buildSync } from 'esbuild';
+const worklet = buildSync({
+  entryPoints: ['src/engine/audio/worklet.ts'],
+  bundle: true,
+  write: false,
+  format: 'iife',
+  platform: 'browser',
+  target: 'chrome120',
+  minify: true,
+}).outputFiles[0].text;
 import { runInNewContext } from 'node:vm';
 function processor() {
   let Processor: any;
   const messages: any[] = [];
-  runInNewContext(readFileSync('assets/audio-worklet.js', 'utf8'), {
+  runInNewContext(worklet, {
     AudioWorkletProcessor: class {
       port = { onmessage: null, postMessage: (m: any) => messages.push(m) };
     },

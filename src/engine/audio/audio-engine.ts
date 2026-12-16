@@ -13,12 +13,7 @@ export class AudioEngine {
   onFailure: (message: string) => void = () => {};
   onPulse: () => void = () => {};
   processor = 'Inactive';
-  constructor(
-    private capture: (constraints: MediaStreamConstraints) => Promise<MediaStream> = (
-      constraints,
-    ) => navigator.mediaDevices.getUserMedia(constraints),
-    private allowPageFallback = false,
-  ) {}
+  constructor(private capture: (constraints: MediaStreamConstraints) => Promise<MediaStream>) {}
   async start(deviceId: string, base: string) {
     this.stop();
     const generation = this.generation;
@@ -41,7 +36,7 @@ export class AudioEngine {
             () =>
               reject(
                 new Error(
-                  'Microphone authorization timed out. Allow Snap Vanish microphone access in System Settings.',
+                  'Microphone authorization timed out. Allow microphone access for this site and browser, then retry.',
                 ),
               ),
             20000,
@@ -93,7 +88,7 @@ export class AudioEngine {
         node = worklet;
         this.processor = 'AudioWorklet';
       } catch (error) {
-        if (!this.allowPageFallback || generation !== this.generation) throw error;
+        if (generation !== this.generation) throw error;
         // Some call sites block extension worklet modules with their CSP. Keep all DSP
         // local and gated, using the same sample processor on the page's audio graph.
         const fallback = context.createScriptProcessor(1024, 1, 1);

@@ -1,35 +1,50 @@
 import { build } from 'esbuild';
-import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { cp, mkdir, readFile, rm } from 'node:fs/promises';
+import { prepareModels } from './prepare-models.mjs';
+
+await prepareModels();
 const out = 'dist/extension';
+const manifest = JSON.parse(await readFile('src/extension/manifest.json', 'utf8'));
+const pkg = JSON.parse(await readFile('package.json', 'utf8'));
+if (manifest.version !== pkg.version) throw new Error('Package and extension versions must match.');
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
-for (const name of ['main', 'content', 'vision-frame', 'popup', 'demo'])
-  await build({
-    entryPoints: [`src/extension/${name}.ts`],
-    outfile: `${out}/${name}.js`,
-    bundle: true,
-    format: 'iife',
-    platform: 'browser',
-    target: 'chrome120',
-    minify: true,
-  });
-for (const name of [
-  'manifest.json',
-  'vision.html',
-  'popup.html',
-  'popup.css',
-  'demo.html',
-  'demo.css',
-  'studio.css',
-])
-  await cp(`src/extension/${name}`, `${out}/${name}`);
-for (const name of ['wasm', 'models', 'workers', 'licenses', 'audio-worklet.js'])
-  await cp(`assets/${name}`, `${out}/${name}`, { recursive: true });
-await mkdir(`${out}/icons`, { recursive: true });
-for (const size of [16, 32, 128])
-  await cp(`assets/icon.iconset/icon_${size}x${size}.png`, `${out}/icons/${size}.png`);
-await cp('LICENSE', `${out}/LICENSE`);
-await writeFile(`${out}/INSTALL.md`, await readFile('docs/BROWSER-EXTENSION.md', 'utf8'));
-console.log(
-  'Built dist/extension — load this folder as an unpacked Chrome extension. No Apple account, driver, or server.',
+const entries = [
+  ...['main', 'content', 'vision-frame', 'popup', 'demo'].map((name) => [
+    `src/extension/${name}.ts`,
+    `${out}/${name}.js`,
+  ]),
+  ['src/engine/workers/vision.worker.ts', `${out}/workers/vision.js`],
+  ['src/engine/audio/worklet.ts', `${out}/audio-worklet.js`],
+];
+await Promise.all(
+  entries.map(([entry, outfile]) =>
+    build({
+      entryPoints: [entry],
+      outfile,
+      bundle: true,
+      format: 'iife',
+      platform: 'browser',
+      target: 'chrome120',
+      minify: true,
+    }),
+  ),
 );
+await Promise.all([
+  ...[
+    'manifest.json',
+    'vision.html',
+    'popup.html',
+    'popup.css',
+    'demo.html',
+    'demo.css',
+    'studio.css',
+  ].map((name) => cp(`src/extension/${name}`, `${out}/${name}`)),
+  ...['models', 'licenses', 'icons'].map((name) =>
+    cp(`assets/${name}`, `${out}/${name}`, { recursive: true }),
+  ),
+  cp('node_modules/@mediapipe/tasks-vision/wasm', `${out}/wasm`, { recursive: true }),
+  cp('LICENSE', `${out}/LICENSE`),
+  cp('docs/BROWSER-EXTENSION.md', `${out}/INSTALL.md`),
+]);
+console.log('Built dist/extension — load this folder as an unpacked Chrome extension.');

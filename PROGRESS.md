@@ -1,36 +1,27 @@
-# Snap Vanish progress — browser extension pivot
+# Snap Vanish progress — extension-only cleanup
 
-## Current scope
+## Current project
 
-The user requested removal of native functionality and a browser extension. Version 0.2.0 targets Chrome tabs on Teams Web and Google Meet. Native FaceTime and desktop Teams are outside scope. The former native prototype is available only in Git history.
+Version 0.2.0 is a standalone Chrome extension targeting Teams Web and Google Meet. It contains the browser controls, local demo and WebGL2/MediaPipe/audio engine. No desktop application, native driver, companion process or Apple developer account is required. FaceTime and desktop meeting apps are outside scope.
 
-## Changes
+## Cleanup
 
-- Removed CMIO/Swift/C sources, RAM transport, activation/signing/readiness scripts, native IPC and desktop loopback output routing.
-- Added an opt-in per-tab Manifest V3 extension with controls, room calibration, manual vanish/return, finger-snap analysis, local mute and device selection.
-- Early pre-join camera requests wait for a per-tab choice, preventing a cached raw preview from surviving enable. Regular capture is explicitly available; switching back after using it requires a reload. Enabled camera/microphone requests receive independently cloned processed tracks. Existing calls must rejoin. Stopped/failed protected tabs reject capture; explicit Turn off restores ordinary requests.
-- Reused the WebGL2/MediaPipe engine. A local extension-origin frame hosts bounded inference workers across a MessagePort; the call page retains its own physical capture/compositor/audio graph.
-- Shared DSP for AudioWorklet and strict-page-policy fallback. DOM-built controls support Trusted Types without changing site CSP. Audio pulses drive hidden-tab processing.
-- Added local call demo, extension build/ZIP scripts and installed-extension tests using synthetic camera/continuous tone.
-- Retained the Electron/Angular local preview. Removed its system camera/device setup claims. Older measurements moved to docs/measurements/legacy-desktop and are explicitly historical.
+- Removed Electron/Angular application code, preload/IPC, desktop configs, DMG packaging, platform icon assets and obsolete development/benchmark scripts.
+- Removed unused runtime/tooling dependencies and regenerated the lockfile offline: 423 packages removed. MediaPipe is the only runtime dependency.
+- Consolidated the workflow: `pnpm build` creates the unpacked extension; `pnpm package` creates its versioned ZIP; `pnpm test:e2e` runs browser tests. Previous extension-prefixed commands remain aliases.
+- Workers and AudioWorklet compile from TypeScript directly into dist/extension. WASM comes from the pinned dependency. Generated SDK/runtime copies are no longer checked into the repository.
+- Model hashes are checked against the committed manifest, including downloads; builds never rewrite the expected hashes.
+- The engine takes explicit browser dependencies. Removed desktop-only defaults and the obsolete microphone-less preview path; failed capture stops processing.
+- Browser tests share a fresh-profile/tone fixture with deterministic cleanup. GPU privacy, camera lifecycle and permission/inference watchdog coverage migrated from Electron into Chromium.
+- Removed obsolete desktop measurements from the active tree; earlier evidence remains in Git history at commit 9f4ca7f. The existing physical extension probe remains clearly labeled as an earlier local-demo run.
 
 ## Verification
 
-- Shared unit suite: 15 tests passed. The obsolete native-loopback input test was removed with that functionality.
-- Desktop preview: 4 Electron tests passed after native removal, including GPU pixel privacy, lifecycle release, offline flow and first-inference watchdog behavior.
-- Browser extension: all 5 installed-extension tests passed, covering offline transitions/sample gate/mute retention, worker-failure fail-closed behavior, strict-policy audio fallback, actual local WebRTC audio/video with received frames advancing while document.hidden is true, and explicit regular-camera choice/reload. A full 5-test run passed in 37.3 seconds after the watchdog correction and pre-join queue change. The affected offline/regular-camera flows passed again after two small control-state refinements.
-- Strict fixture uses script-src self, worker-src none, frame-src self and require-trusted-types-for script. It loads the actual extension, not a test copy of the engine.
+- Strict browser TypeScript check and extension build passed.
+- 15 state/gesture/audio sample tests passed. Worklet tests compile the actual source in memory rather than reading a checked-in build output.
+- All 8 browser tests passed: offline pre-join processing, vanish/return and mute retention; worker failure; audio fallback; local WebRTC/background video; regular-camera choice/reload; GPU privacy pixels; cancellation/device restart; and separate permission/first-inference/steady-state timing budgets.
+- The prior real-camera demo delivered 1280×720 at 30 FPS with processed 48 kHz audio, measured silence on mute and released tracks on Stop. It predates this cleanup; see docs/measurements/extension-physical.json. No new human accuracy or meeting-delivery claim is made.
 
-## Acceptance still open
+## Remaining acceptance
 
-Authenticated Teams/Meet calls with a receiver, physical extension snap tests, quantified false positives/latency, sustained background/power-mode behavior, segmentation edge quality, final-extension hour and memory/latency targets. No media recording or meeting transmission has been performed by the local fixture.
-
-## Physical browser probe
-
-The real extension’s local demo opened physical camera/microphone capture and delivered live 1280×720 video plus 48 kHz processed audio tracks. The 15-second probe reported 30 camera/output FPS, hands GPU 18.0 ms and segmentation 10.6 ms in its final sample. Muting produced measured outgoing level 0.00000 and Stop ended the issued tracks. See docs/measurements/extension-physical.json. No meeting or human snap accuracy is implied.
-
-The permission flow exposed an initialization deadline that included time spent approving the microphone. The inference budget now starts when the processing loop can run; a regression delays microphone acquisition 16 seconds, then separately tests slow first inference and a steady-state stall. This small deadline correction follows the physical probe. The final 4 Electron tests passed in 47.4 seconds, including the delayed-permission/first-frame/steady-state regression; the final 5 extension tests also passed.
-
-## Deliverable
-
-The unpacked extension is built at dist/extension. The current ZIP is release/Snap-Vanish-Extension-0.2.0.zip; archive validation and a SHA-256 record accompany the final build. The obsolete 0.1.0 app/DMG and uninstalled audio-driver download were removed from generated outputs. No system driver or camera extension was installed. Fresh browser test profiles are closed and their camera/microphone tracks released.
+Authenticated Teams/Meet calls with a receiver, quantified physical snap success/false positives/latency, sustained background/power-mode behavior, detailed segmentation edges, final-extension hour and memory/latency targets. Automated fixtures never join a meeting or record human media.

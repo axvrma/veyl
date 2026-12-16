@@ -21,10 +21,10 @@ export const defaultOptions: EngineOptions = {
   quality: 'balanced',
 };
 export interface EngineRuntime {
-  baseUrl?: string;
-  createWorker?: (url: string) => Worker;
-  capture?: (constraints: MediaStreamConstraints) => Promise<MediaStream>;
-  audio?: AudioEngine;
+  baseUrl: string;
+  createWorker: (url: string) => Worker;
+  capture: (constraints: MediaStreamConstraints) => Promise<MediaStream>;
+  audio: AudioEngine;
 }
 export class VanishEngine {
   readonly machine = new VanishMachine();
@@ -71,9 +71,9 @@ export class VanishEngine {
   onFrame: () => void = () => {};
   constructor(
     private canvas: HTMLCanvasElement,
-    private runtime: EngineRuntime = {},
+    private runtime: EngineRuntime,
   ) {
-    this.audio = runtime.audio ?? new AudioEngine();
+    this.audio = runtime.audio;
     this.audio.onPulse = () => {
       if (document.hidden) this.tick(performance.now());
     };
@@ -136,9 +136,7 @@ export class VanishEngine {
     this.warning = '';
     this.onUpdate();
     try {
-      const capture = (
-        this.runtime.capture ?? navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices)
-      )({
+      const capture = this.runtime.capture({
         video: {
           deviceId: cameraId ? { exact: cameraId } : undefined,
           width: { ideal: this.options.resolution === '1080' ? 1920 : 1280, max: 1920 },
@@ -157,7 +155,7 @@ export class VanishEngine {
               () =>
                 reject(
                   new Error(
-                    'Camera authorization timed out. Allow Snap Vanish in System Settings → Privacy & Security → Camera, then retry.',
+                    'Camera authorization timed out. Allow camera access for this site and browser, then retry.',
                   ),
                 ),
               20000,
@@ -209,12 +207,10 @@ export class VanishEngine {
       this.reference = undefined;
       this.frames = 0;
       this.statsAt = performance.now();
-      const base = this.runtime.baseUrl ?? new URL('./', document.baseURI).href;
+      const base = this.runtime.baseUrl;
       this.visionStartedAt = performance.now();
       for (const [i, kind] of ['hands', 'segmentation'].entries()) {
-        const worker =
-          this.runtime.createWorker?.(base + 'workers/vision.js') ??
-          new Worker(base + 'workers/vision.js');
+        const worker = this.runtime.createWorker(base + 'workers/vision.js');
         this.workers.push(worker);
         worker.onmessage = ({ data }) => {
           if (!this.running || generation !== this.generation) return;
@@ -253,15 +249,7 @@ export class VanishEngine {
         };
         worker.postMessage({ type: 'init', kind, base });
       }
-      try {
-        await this.audio.start(micId, base);
-      } catch (error) {
-        if (generation !== this.generation) return;
-        this.warning =
-          (error instanceof Error ? error.message : 'Microphone unavailable.') +
-          ' Manual effects remain available; snap confirmation needs a physical microphone.';
-        console.warn(error);
-      }
+      await this.audio.start(micId, base);
       if (generation !== this.generation) return;
       // The processing loop starts after interactive microphone permission. Do not
       // count time spent reading a browser/OS prompt against the inference watchdog.
