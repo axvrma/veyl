@@ -1,19 +1,19 @@
 {
-  "at": "2026-12-16T10:30:12.038466+00:00",
-  "file": "release/Snap-Vanish-Extension-0.2.0.zip",
+  "at": "2026-12-16T15:42:53.499987+00:00",
+  "file": "website/public/downloads/VEYL-Extension-0.2.0.zip",
   "version": "0.2.0",
   "extensionId": "hgkkkmginklcdbfinfkkbnomdpingoic",
-  "bytes": 14821849,
-  "sha256": "10ac9c2e059a901c06af31f4bb3182f5a3046d52c2a576e5d11f4dec28e6dd3c",
+  "bytes": 14806982,
+  "sha256": "5897996d0eb0a7fc902e39e1977467c93ee6c0ca4c72f17a053b0c8bb0e7bfe1",
   "zipValidation": "passed",
   "tests": {
     "unit": 15,
-    "browser": 8
+    "browser": 8,
+    "website": 8
   },
   "nativeIntegration": false,
-  "realMeetingValidation": "not performed; local WebRTC and physical demo only",
+  "realMeetingValidation": "not performed by this task; local WebRTC fixtures only",
   "desktopApplication": false,
-  "runtimeDependencies": [
-    "@mediapipe/tasks-vision"
-  ]
+  "runtimeDependencies": ["@mediapipe/tasks-vision"],
+  "website": "isolated Angular static build, no extension/model compilation"
 }

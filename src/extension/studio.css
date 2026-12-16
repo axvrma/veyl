@@ -7,8 +7,8 @@
   width: 320px;
   max-height: calc(100vh - 40px);
   overflow: auto;
-  background: #15151b;
-  color: #f3f0fa;
+  background: var(--extension-surface, #15151b);
+  color: var(--text-primary, #f3f0fa);
   border: 1px solid #42404e;
   border-radius: 18px;
   box-shadow: 0 18px 60px #0007;
@@ -86,7 +86,7 @@
   cursor: pointer;
 }
 #snap-vanish-studio button.sv-primary {
-  background: #a089df;
+  background: var(--accent-strong, #a089df);
   color: #100b1b;
   font-weight: 700;
 }
@@ -104,10 +104,10 @@
 #snap-vanish-studio input[type='range'] {
   display: block;
   width: 100%;
-  accent-color: #b69ae9;
+  accent-color: var(--accent, #b69ae9);
 }
 #snap-vanish-studio input[type='checkbox'] {
-  accent-color: #b69ae9;
+  accent-color: var(--accent, #b69ae9);
   margin-right: 7px;
 }
 #snap-vanish-studio .sv-check {
@@ -148,4 +148,10 @@
 }
 #snap-vanish-studio [data-diagnostics] {
   white-space: pre-line;
+}
+#snap-vanish-studio header strong {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  letter-spacing: 2px;
 }

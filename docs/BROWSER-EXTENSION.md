@@ -1,4 +1,4 @@
-# Snap Vanish browser extension
+# VEYL browser extension
 
 A Manifest V3 extension for Chrome. Initial target sites: Google Meet, Teams Web (`teams.microsoft.com`, `teams.live.com`, `teams.cloud.microsoft` and their subdomains). Native FaceTime and desktop meeting apps are outside this version’s scope. No Apple developer account or virtual-device driver is needed. Browser microphone/camera permissions are still required.
 
@@ -7,11 +7,11 @@ A Manifest V3 extension for Chrome. Initial target sites: Google Meet, Teams Web
 1. Build with `pnpm build`, or unzip the provided extension archive.
 2. Open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked**, and select `dist/extension` (or the unzipped folder containing `manifest.json`).
 3. Reload any already-open supported meeting tabs. Open the extension’s toolbar popup to show its controls, or try the local demo.
-4. Each supported tab first waits for your choice: **Enable for this tab** or **Use regular camera**. Early pre-join camera requests are queued until that choice, so an already-cached raw preview cannot bypass the effect. Enable Snap Vanish **before joining**. Allow camera/microphone access. Choose physical inputs before enabling.
+4. Each supported tab first waits for your choice: **Enable for this tab** or **Use regular camera**. Early pre-join camera requests are queued until that choice, so an already-cached raw preview cannot bypass the effect. Enable VEYL **before joining**. Allow camera/microphone access. Choose physical inputs before enabling.
 5. Capture an empty room: a 3-second lead-in followed by 3 seconds of averaging; capture waits while a person remains in view. Return after the status says room captured.
 6. Join your browser call. The page’s new camera/microphone requests receive processed tracks. Existing streams require rejoining. Use the meeting’s ordinary mute controls normally.
 7. Snap in camera view or use Vanish/Reappear. Snap detection needs both the hand release and corresponding sound. The outgoing microphone is silent during both transitions and invisibility.
-8. **Stop camera & microphone** ends outgoing tracks and releases capture. The tab remains protected and rejects new requests until enabled again. **Turn off for this tab** explicitly restores ordinary capture for future requests. Reloading resets the tab to the initial choice. If regular capture has already been used, switching back to Snap Vanish requires a reload to invalidate cached raw tracks.
+8. **Stop camera & microphone** ends outgoing tracks and releases capture. The tab remains protected and rejects new requests until enabled again. **Turn off for this tab** explicitly restores ordinary capture for future requests. Reloading resets the tab to the initial choice. If regular capture has already been used, switching back to VEYL requires a reload to invalidate cached raw tracks.
 
 ## Scope and privacy
 

@@ -8,7 +8,7 @@ export class VisionBridge {
     this.close();
     const frame = document.createElement('iframe');
     this.frame = frame;
-    frame.title = 'Snap Vanish local vision';
+    frame.title = 'VEYL local vision';
     frame.src = base + 'vision.html';
     frame.id = 'snap-vanish-vision-frame';
     frame.tabIndex = -1;

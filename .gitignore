@@ -6,3 +6,6 @@ test-results/
 *.log
 dist/
 .env*
+
+.angular/
+.lighthouseci/

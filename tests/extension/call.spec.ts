@@ -112,7 +112,7 @@ test('offline extension delivers processed camera/audio, vanishes, preserves mee
       }
     }),
   ).toBe('NotReadableError');
-  await expect(page.locator('iframe[title="Snap Vanish local vision"]')).toHaveCount(0);
+  await expect(page.locator('iframe[title="VEYL local vision"]')).toHaveCount(0);
 });
 
 test('worker failure ends outgoing tracks and enabled capture never falls back to the raw camera', async ({
@@ -120,7 +120,7 @@ test('worker failure ends outgoing tracks and enabled capture never falls back t
 }) => {
   await enable(page);
   await call(page);
-  await page.locator('iframe[title="Snap Vanish local vision"]').evaluate((el) => el.remove());
+  await page.locator('iframe[title="VEYL local vision"]').evaluate((el) => el.remove());
   await expect(page.locator('#snap-vanish-studio')).toHaveAttribute('data-state', 'ERROR', {
     timeout: 15000,
   });
@@ -284,8 +284,8 @@ test('regular-camera choice releases queued requests and requires reload before 
     ),
   ).toBe(true);
   await expect(page.locator('#snap-vanish-studio')).toHaveAttribute('data-armed', 'false');
-  await expect(page.locator('iframe[title="Snap Vanish local vision"]')).toHaveCount(0);
-  await page.getByRole('button', { name: 'Reload tab to use Snap Vanish', exact: true }).click();
+  await expect(page.locator('iframe[title="VEYL local vision"]')).toHaveCount(0);
+  await page.getByRole('button', { name: 'Reload tab to use VEYL', exact: true }).click();
   await expect(page.locator('#snap-vanish-studio')).toHaveAttribute('data-mode', 'choice');
   await expect(
     page.getByRole('button', { name: 'Enable for this tab', exact: true }),

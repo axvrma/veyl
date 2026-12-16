@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-16T15:42:53.500377+00:00",
+  "extension": {
+    "version": "0.2.0",
+    "id": "hgkkkmginklcdbfinfkkbnomdpingoic",
+    "unitTests": 15,
+    "browserTests": 8,
+    "zipIntegrity": "passed",
+    "publicKeyAndPermissions": "preserved",
+    "angularInRuntime": false
+  },
+  "website": {
+    "browserTests": 8,
+    "staticRoutes": ["/", "/engineering", "/privacy"],
+    "notFoundStatus": 404,
+    "isolatedBuild": "passed; see build-isolation.json",
+    "viewports": [1440, 1280, 1024, 768, 390],
+    "horizontalOverflow": false,
+    "brokenImages": [],
+    "pageErrors": [],
+    "cameraOrMicrophoneRequests": 0,
+    "cspViolations": 0,
+    "functionsOrServer": false,
+    "lighthouse": "see ../audits/summary.json"
+  },
+  "notes": [
+    "An initial extension startup check timed out while independent browser workloads ran concurrently. Its isolated retry passed, and the final complete extension suite passed 8/8.",
+    "The final homepage starts GPU work on Play effect; reduced motion and static WebGL fallbacks remain available.",
+    "No publication or DNS change. Authenticated meeting and quantified physical-snap validation remain pending."
+  ]
+}

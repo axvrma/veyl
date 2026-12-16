@@ -2,7 +2,7 @@ body {
   width: 285px;
   margin: 0;
   padding: 23px;
-  background: #15151b;
+  background: var(--extension-surface, #15151b);
   color: #f6f0fc;
   font:
     13px/1.6 -apple-system,
@@ -24,7 +24,7 @@ button {
   margin: 7px 0;
   border: 1px solid #76608e;
   border-radius: 9px;
-  background: #b69ae9;
+  background: var(--accent, #b69ae9);
   color: #150d20;
   font-weight: 600;
   cursor: pointer;
@@ -32,4 +32,10 @@ button {
 button + button {
   background: #2b2537;
   color: #e7d9fa;
+}
+h1 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  letter-spacing: 3px;
 }

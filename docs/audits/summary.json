@@ -1,0 +1,46 @@
+[
+  {
+    "name": "home-mobile",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcp": "2.0 s",
+    "cls": "0"
+  },
+  {
+    "name": "home-desktop",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcp": "0.4 s",
+    "cls": "0"
+  },
+  {
+    "name": "engineering",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcp": "1.7 s",
+    "cls": "0"
+  },
+  {
+    "name": "privacy",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "lcp": "1.7 s",
+    "cls": "0"
+  }
+]
