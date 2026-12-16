@@ -20,10 +20,16 @@ export const defaultOptions: EngineOptions = {
   direction: 'right',
   quality: 'balanced',
 };
+export interface EngineRuntime {
+  baseUrl?: string;
+  createWorker?: (url: string) => Worker;
+  capture?: (constraints: MediaStreamConstraints) => Promise<MediaStream>;
+  audio?: AudioEngine;
+}
 export class VanishEngine {
   readonly machine = new VanishMachine();
   readonly detector = new SnapDetector();
-  readonly audio = new AudioEngine();
+  readonly audio: AudioEngine;
   options: EngineOptions = { ...defaultOptions };
   private video = document.createElement('video');
   private stream?: MediaStream;
@@ -51,10 +57,6 @@ export class VanishEngine {
   private checkCanvas = new OffscreenCanvas(32, 18);
   private reference?: Uint8ClampedArray;
   private motionAt = 0;
-  nativeReady = false;
-  nativeReadbackMs = 0;
-  private nativeBusy = false;
-  private nativePixels?: Uint8Array;
   outputFps = 0;
   handMs = 0;
   handDelegate = 'Loading';
@@ -66,7 +68,15 @@ export class VanishEngine {
   error = '';
   warning = '';
   onUpdate: () => void = () => {};
-  constructor(private canvas: HTMLCanvasElement) {
+  onFrame: () => void = () => {};
+  constructor(
+    private canvas: HTMLCanvasElement,
+    private runtime: EngineRuntime = {},
+  ) {
+    this.audio = runtime.audio ?? new AudioEngine();
+    this.audio.onPulse = () => {
+      if (document.hidden) this.tick(performance.now());
+    };
     this.detector.onSnap = () => this.snap();
     this.detector.canTrigger = () =>
       this.ready &&
@@ -126,7 +136,9 @@ export class VanishEngine {
     this.warning = '';
     this.onUpdate();
     try {
-      const capture = navigator.mediaDevices.getUserMedia({
+      const capture = (
+        this.runtime.capture ?? navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices)
+      )({
         video: {
           deviceId: cameraId ? { exact: cameraId } : undefined,
           width: { ideal: this.options.resolution === '1080' ? 1920 : 1280, max: 1920 },
@@ -165,10 +177,6 @@ export class VanishEngine {
         return;
       }
       this.stream = stream;
-      if (stream.getVideoTracks().some((track) => /snap vanish camera/i.test(track.label)))
-        throw new Error(
-          'Choose a physical camera as input. Snap Vanish Camera is an output device.',
-        );
       this.video.muted = true;
       this.video.playsInline = true;
       this.video.srcObject = this.stream;
@@ -201,10 +209,12 @@ export class VanishEngine {
       this.reference = undefined;
       this.frames = 0;
       this.statsAt = performance.now();
-      const base = new URL('./', document.baseURI).href;
+      const base = this.runtime.baseUrl ?? new URL('./', document.baseURI).href;
       this.visionStartedAt = performance.now();
       for (const [i, kind] of ['hands', 'segmentation'].entries()) {
-        const worker = new Worker(base + 'workers/vision.js');
+        const worker =
+          this.runtime.createWorker?.(base + 'workers/vision.js') ??
+          new Worker(base + 'workers/vision.js');
         this.workers.push(worker);
         worker.onmessage = ({ data }) => {
           if (!this.running || generation !== this.generation) return;
@@ -253,11 +263,9 @@ export class VanishEngine {
         console.warn(error);
       }
       if (generation !== this.generation) return;
-      const nativeReady = (await window.desktop?.nativeStart()) ?? false;
-      if (generation !== this.generation) return;
-      this.nativeReady = nativeReady;
-      if (this.nativeReady)
-        this.nativePixels = new Uint8Array(this.canvas.width * this.canvas.height * 4);
+      // The processing loop starts after interactive microphone permission. Do not
+      // count time spent reading a browser/OS prompt against the inference watchdog.
+      this.visionStartedAt = performance.now();
       this.captureStatsAt = performance.now();
       this.captureFrames = 0;
       this.captureCallback = this.video.requestVideoFrameCallback(this.captureTick);
@@ -358,10 +366,14 @@ export class VanishEngine {
   private loop = (now: number) => {
     if (!this.running) return;
     this.raf = requestAnimationFrame(this.loop);
+    this.tick(now);
+  };
+  private tick(now: number) {
+    if (!this.running) return;
     this.scheduleInference(now);
     if (now - this.lastDraw < 1000 / 30 - 1) return;
     if (now - this.lastDraw > 70 && this.lastDraw) this.droppedFrames++;
-    this.lastDraw = now;
+    this.lastDraw = now - ((now - this.lastDraw) % (1000 / 30));
     try {
       if (this.reappearPending && now - this.reappearRequested > 3000)
         throw new Error(
@@ -413,26 +425,7 @@ export class VanishEngine {
         this.motionAt = now;
         this.checkMovement();
       }
-      if (this.nativeReady && !this.nativeBusy && this.nativePixels) {
-        this.nativeBusy = true;
-        const start = performance.now();
-        const gl = this.compositor!.gl;
-        gl.readPixels(
-          0,
-          0,
-          this.canvas.width,
-          this.canvas.height,
-          gl.RGBA,
-          gl.UNSIGNED_BYTE,
-          this.nativePixels,
-        );
-        this.nativeReadbackMs = performance.now() - start;
-        void window
-          .desktop!.nativeFrame(this.canvas.width, this.canvas.height, this.nativePixels)
-          .finally(() => {
-            this.nativeBusy = false;
-          });
-      }
+      this.onFrame();
       this.frames++;
       if (now - this.statsAt >= 500) {
         this.outputFps = (this.frames * 1000) / (now - this.statsAt);
@@ -443,7 +436,7 @@ export class VanishEngine {
     } catch (error) {
       this.fail(String(error));
     }
-  };
+  }
   private sample() {
     const ctx = this.checkCanvas.getContext('2d')!;
     ctx.drawImage(this.video, 0, 0, 32, 18);
@@ -476,9 +469,6 @@ export class VanishEngine {
       this.onUpdate();
     }
   }
-  nativeFailure() {
-    this.fail('Native camera transport stopped unexpectedly. Processing stopped for privacy.');
-  }
   private fail(message: string) {
     this.stop();
     this.machine.fail();
@@ -487,10 +477,6 @@ export class VanishEngine {
   }
   stop() {
     ++this.generation;
-    window.desktop?.nativeStop();
-    this.nativeReady = false;
-    this.nativeBusy = false;
-    this.nativePixels = undefined;
     this.reappearPending = false;
     this.running = false;
     this.starting = false;

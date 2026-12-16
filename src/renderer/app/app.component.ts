@@ -24,7 +24,6 @@ export class AppComponent implements AfterViewInit, OnDestroy {
   devices = signal<MediaDeviceInfo[]>([]);
   camera = signal('');
   microphone = signal('');
-  audioOutput = signal('');
   settings = signal<EngineOptions>({ ...defaultOptions });
   enabled = signal(false);
   starting = signal(false);
@@ -45,14 +44,6 @@ export class AppComponent implements AfterViewInit, OnDestroy {
   systemMetrics = signal({ cpu: 0, memory: 0 });
   private metricsTimer?: ReturnType<typeof setInterval>;
   private unsubscribe?: () => void;
-  private unsubscribeNative?: () => void;
-  nativeActivatable = signal(false);
-  async activateCamera() {
-    this.info.set(
-      (await window.desktop?.nativeActivate()) ??
-        'Native integration is available in the desktop app.',
-    );
-  }
   private launchVersion = 0;
   info = signal('');
   constructor() {
@@ -75,18 +66,12 @@ export class AppComponent implements AfterViewInit, OnDestroy {
         this.packaged.set(value.packaged);
       }
     });
-    void window.desktop?.nativeCapabilities().then((value) => this.nativeActivatable.set(value));
-    this.unsubscribeNative = window.desktop?.onNativeStatus((message) => {
-      this.info.set(message);
-      void this.loadDevices();
-    });
     navigator.mediaDevices.addEventListener('devicechange', this.deviceChange);
     this.unsubscribe = window.desktop?.onAction((action) => {
       if (action === 'snap') this.snap();
       else if (action === 'toggle') void this.toggle();
       else if (action === 'settings') this.navigate('settings');
       else if (action === 'stop') this.stop();
-      else if (action === 'native-failure') this.engine.nativeFailure();
       else if (action === 'wake')
         this.info.set('System resumed. Enable the engine when you are ready.');
     });
@@ -115,24 +100,10 @@ export class AppComponent implements AfterViewInit, OnDestroy {
     return device.deviceId;
   }
   get cameras() {
-    return this.devices().filter(
-      (d) => d.kind === 'videoinput' && !/snap vanish camera/i.test(d.label),
-    );
-  }
-  get nativeDevicePresent() {
-    return this.devices().some(
-      (d) => d.kind === 'videoinput' && /snap vanish camera/i.test(d.label),
-    );
+    return this.devices().filter((d) => d.kind === 'videoinput');
   }
   get microphones() {
-    return this.devices().filter(
-      (d) => d.kind === 'audioinput' && !/blackhole|snap vanish|loopback|vb-audio/i.test(d.label),
-    );
-  }
-  get virtualOutputs() {
-    return this.devices().filter(
-      (d) => d.kind === 'audiooutput' && /blackhole|snap vanish|loopback|vb-audio/i.test(d.label),
-    );
+    return this.devices().filter((device) => device.kind === 'audioinput');
   }
   async toggle() {
     if (this.enabled() || this.starting()) {
@@ -150,7 +121,6 @@ export class AppComponent implements AfterViewInit, OnDestroy {
       if (version !== this.launchVersion) return;
       await this.engine.start(this.camera(), this.microphone());
       await this.loadDevices();
-      if (this.audioOutput()) await this.engine.audio.route(this.audioOutput());
     } catch (error) {
       this.error.set(String(error));
     } finally {
@@ -175,15 +145,6 @@ export class AppComponent implements AfterViewInit, OnDestroy {
     if (this.enabled()) {
       this.stop();
       await this.start();
-    }
-  }
-  async route(event: Event) {
-    const value = (event.target as HTMLSelectElement).value;
-    try {
-      await this.engine.audio.route(value);
-      this.audioOutput.set(value);
-    } catch (error) {
-      this.error.set(String(error));
     }
   }
   option(key: keyof EngineOptions, event: Event) {
@@ -280,7 +241,6 @@ export class AppComponent implements AfterViewInit, OnDestroy {
   ngOnDestroy() {
     this.engine?.stop();
     this.unsubscribe?.();
-    this.unsubscribeNative?.();
     if (this.metricsTimer) clearInterval(this.metricsTimer);
     navigator.mediaDevices.removeEventListener('devicechange', this.deviceChange);
   }

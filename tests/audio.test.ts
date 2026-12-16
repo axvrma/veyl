@@ -39,29 +39,3 @@ describe('actual AudioWorklet sample processing', () => {
     expect(messages.some((m) => m.type === 'transient')).toBe(true);
   });
 });
-
-describe('physical input isolation', () => {
-  it('releases a virtual loopback input without opening a playback context', async () => {
-    const { AudioEngine } = await import('../src/engine/audio/audio-engine');
-    const original = Object.getOwnPropertyDescriptor(globalThis, 'navigator');
-    let stopped = 0;
-    const track = { label: 'Snap Vanish Microphone', stop: () => stopped++ };
-    Object.defineProperty(globalThis, 'navigator', {
-      configurable: true,
-      value: {
-        mediaDevices: {
-          getUserMedia: async () => ({ getAudioTracks: () => [track], getTracks: () => [track] }),
-        },
-      },
-    });
-    try {
-      await expect(new AudioEngine().start('', 'file:///test/')).rejects.toThrow(
-        'physical microphone',
-      );
-      expect(stopped).toBe(1);
-    } finally {
-      if (original) Object.defineProperty(globalThis, 'navigator', original);
-      else delete (globalThis as any).navigator;
-    }
-  });
-});

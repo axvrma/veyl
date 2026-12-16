@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-16T10:13:20.009451+00:00",
+  "file": "release/Snap-Vanish-Extension-0.2.0.zip",
+  "version": "0.2.0",
+  "extensionId": "hgkkkmginklcdbfinfkkbnomdpingoic",
+  "bytes": 14827546,
+  "sha256": "93f4537755ef93af59c90d42e12d7e93c0666a73d4e714c51811ced318f500b9",
+  "zipValidation": "passed",
+  "tests": {
+    "unit": 15,
+    "extension": 5,
+    "desktopPreview": 4
+  },
+  "nativeIntegration": false,
+  "realMeetingValidation": "not performed; local WebRTC and physical demo only"
+}

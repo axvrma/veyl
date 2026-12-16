@@ -1,0 +1,63 @@
+{
+  "at": "2026-12-16T09:58:19.618Z",
+  "source": "fresh browser, physical camera/microphone, local extension demo only; no recording or meeting transmission",
+  "passed": true,
+  "diagnostics": "2 outgoing tracks · AudioWorklet\nCamera 1280 × 720 · 30.0 FPS\nHands GPU: 18.0 ms · segmentation: 10.6 ms\nInput 0.0009 · output 0.0009 · 30 FPS",
+  "devices": [
+    {
+      "kind": "audioinput",
+      "label": "Abhishek's iPhone Microphone"
+    },
+    {
+      "kind": "audioinput",
+      "label": "MacBook Air Microphone (Built-in)"
+    },
+    {
+      "kind": "audioinput",
+      "label": "Default - MacBook Air Microphone (Built-in)"
+    },
+    {
+      "kind": "videoinput",
+      "label": "FaceTime HD Camera (1C1C:B782)"
+    },
+    {
+      "kind": "videoinput",
+      "label": "Abhishek's iPhone Camera"
+    },
+    {
+      "kind": "audiooutput",
+      "label": "Default - MacBook Air Speakers (Built-in)"
+    },
+    {
+      "kind": "audiooutput",
+      "label": "MacBook Air Speakers (Built-in)"
+    }
+  ],
+  "received": [
+    {
+      "kind": "audio",
+      "state": "live",
+      "settings": {
+        "channelCount": 2,
+        "deviceId": "WebAudio-89f34c5f-f077-4c74-a564-834dd9a95416",
+        "latency": 0.01,
+        "sampleRate": 48000,
+        "sampleSize": 16
+      }
+    },
+    {
+      "kind": "video",
+      "state": "live",
+      "settings": {
+        "aspectRatio": 1.7777777777777777,
+        "deviceId": "ggf4SNQL5diGUHRFPCQuTWppGeOMSOE5pSjoy+gDp3lDOKIzCGz+D8s2GhwVE6TE7t9EcQjHDZnoPnMMAbd1+Q==",
+        "frameRate": 0,
+        "height": 720,
+        "resizeMode": "none",
+        "width": 1280
+      }
+    }
+  ],
+  "mutedLevel": "Microphone level: 0.00000",
+  "stopped": true
+}

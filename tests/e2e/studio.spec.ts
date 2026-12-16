@@ -18,10 +18,7 @@ test('offline desktop capture, room calibration, vanish/reappear, settings and s
     });
     await expect(page.getByRole('heading', { name: /Studio\s*✦/ })).toBeVisible();
     expect(await page.evaluate(() => typeof (window as any).require)).toBe('undefined');
-    expect(await page.evaluate(() => window.desktop!.nativeCapabilities())).toBe(false);
-    expect(await page.evaluate(() => window.desktop!.nativeActivate())).toContain(
-      'no signed camera extension',
-    );
+    expect(await page.evaluate(() => 'nativeStart' in window.desktop!)).toBe(false);
     await page.context().setOffline(true);
     await page.getByRole('button', { name: 'Enable Snap Vanish' }).click();
     await expect(page.getByText('Visible', { exact: true })).toBeVisible({ timeout: 30000 });

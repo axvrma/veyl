@@ -13,6 +13,12 @@ test('first vision inference may warm up without weakening the steady-state watc
     const page = await app.firstWindow();
     await page.getByRole('button', { name: 'Enable Snap Vanish' }).waitFor();
     await page.evaluate(() => {
+      const capture = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+      navigator.mediaDevices.getUserMedia = async (constraints) => {
+        // An interactive microphone permission prompt must not consume the model budget.
+        if (constraints?.audio) await new Promise((resolve) => setTimeout(resolve, 16000));
+        return capture(constraints);
+      };
       const OriginalWorker = window.Worker;
       window.Worker = class extends OriginalWorker {
         private firstHand = true;

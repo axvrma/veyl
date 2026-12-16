@@ -14,6 +14,15 @@ await build({
   target: 'chrome120',
   minify: true,
 });
+await build({
+  entryPoints: ['src/engine/audio/worklet.ts'],
+  outfile: 'assets/audio-worklet.js',
+  bundle: true,
+  format: 'iife',
+  platform: 'browser',
+  target: 'chrome120',
+  minify: true,
+});
 const models = [
   [
     'hand_landmarker.task',

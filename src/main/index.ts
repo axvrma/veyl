@@ -12,8 +12,6 @@ import {
 } from 'electron';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { NativeCamera } from './native-camera';
-const nativeCamera = new NativeCamera();
 const dirname = fileURLToPath(new URL('.', import.meta.url));
 let window: BrowserWindow | null = null;
 let tray: Tray | null = null;
@@ -56,7 +54,6 @@ function createWindow() {
   window.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
   window.webContents.on('will-navigate', (event) => event.preventDefault());
   window.webContents.on('render-process-gone', () => {
-    nativeCamera.stop();
     window?.reload();
   });
   window.on('close', (event) => {
@@ -103,26 +100,6 @@ else {
         process.platform !== 'darwin' ||
         systemPreferences.getMediaAccessStatus('camera') !== 'denied'
       );
-    });
-    nativeCamera.onFailure = () => send('native-failure');
-    nativeCamera.onActivation = (message) => window?.webContents.send('native-status', message);
-    ipcMain.handle(
-      'native-capabilities',
-      (event) => event.sender === window?.webContents && nativeCamera.canActivate,
-    );
-    ipcMain.handle('native-activate', (event) =>
-      event.sender === window?.webContents ? nativeCamera.activate() : 'Not authorized.',
-    );
-    ipcMain.handle('native-start', (event) =>
-      event.sender === window?.webContents ? nativeCamera.start() : false,
-    );
-    ipcMain.handle(
-      'native-frame',
-      (event, width: unknown, height: unknown, pixels: unknown) =>
-        event.sender === window?.webContents && nativeCamera.frame(width, height, pixels),
-    );
-    ipcMain.on('native-stop', (event) => {
-      if (event.sender === window?.webContents) nativeCamera.stop();
     });
     ipcMain.handle('preferences-read', (event) =>
       event.sender === window?.webContents
@@ -219,7 +196,6 @@ else {
   });
   app.on('before-quit', () => {
     quitting = true;
-    nativeCamera.shutdown();
   });
   app.on('window-all-closed', () => {
     if (!background) app.quit();

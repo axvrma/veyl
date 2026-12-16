@@ -1,8 +1,9 @@
+import { SampleGate } from './sample-gate';
 export class AudioEngine {
   private context?: AudioContext;
   private stream?: MediaStream;
-  private node?: AudioWorkletNode;
-  private sink?: HTMLAudioElement;
+  private node?: AudioWorkletNode | ScriptProcessorNode;
+  private sampleGate?: SampleGate;
   private generation = 0;
   outputStream?: MediaStream;
   inputLevel = 0;
@@ -10,10 +11,18 @@ export class AudioEngine {
   latency = 0;
   onTransient: (strength: number) => void = () => {};
   onFailure: (message: string) => void = () => {};
+  onPulse: () => void = () => {};
+  processor = 'Inactive';
+  constructor(
+    private capture: (constraints: MediaStreamConstraints) => Promise<MediaStream> = (
+      constraints,
+    ) => navigator.mediaDevices.getUserMedia(constraints),
+    private allowPageFallback = false,
+  ) {}
   async start(deviceId: string, base: string) {
     this.stop();
     const generation = this.generation;
-    const request = navigator.mediaDevices.getUserMedia({
+    const request = this.capture({
       audio: {
         deviceId: deviceId ? { exact: deviceId } : undefined,
         echoCancellation: false,
@@ -51,37 +60,61 @@ export class AudioEngine {
       stream.getTracks().forEach((t) => t.stop());
       throw new Error('Microphone start cancelled.');
     }
-    if (
-      stream
-        .getAudioTracks()
-        .some((track) => /blackhole|snap vanish|loopback|vb-audio/i.test(track.label))
-    ) {
-      stream.getTracks().forEach((track) => track.stop());
-      throw new Error(
-        'Choose a physical microphone as input. Virtual loopback devices are outputs.',
-      );
-    }
     const context = new AudioContext({ latencyHint: 'interactive' });
     try {
-      await context.audioWorklet.addModule(base + 'audio-worklet.js');
-      if (generation !== this.generation) throw new Error('Microphone start cancelled.');
-      const node = new AudioWorkletNode(context, 'snap-audio', {
-        numberOfInputs: 1,
-        numberOfOutputs: 1,
-        outputChannelCount: [1],
-      });
-      node.port.onmessage = ({ data }) => {
+      let node: AudioWorkletNode | ScriptProcessorNode;
+      const receive = (data: {
+        type: string;
+        strength?: number;
+        input?: number;
+        output?: number;
+      }) => {
         if (generation !== this.generation) return;
-        if (data.type === 'transient') this.onTransient(data.strength);
+        this.onPulse();
+        if (data.type === 'transient') this.onTransient(data.strength!);
         else {
-          this.inputLevel = data.input;
-          this.outputLevel = data.output;
+          this.inputLevel = data.input!;
+          this.outputLevel = data.output!;
         }
       };
-      node.onprocessorerror = () => {
-        if (generation === this.generation)
-          this.onFailure('Audio processing failed. Output stopped for privacy.');
-      };
+      try {
+        await context.audioWorklet.addModule(base + 'audio-worklet.js');
+        if (generation !== this.generation) throw new Error('Microphone start cancelled.');
+        const worklet = new AudioWorkletNode(context, 'snap-audio', {
+          numberOfInputs: 1,
+          numberOfOutputs: 1,
+          outputChannelCount: [1],
+        });
+        worklet.port.onmessage = ({ data }) => receive(data);
+        worklet.onprocessorerror = () => {
+          if (generation === this.generation)
+            this.onFailure('Audio processing failed. Output stopped for privacy.');
+        };
+        node = worklet;
+        this.processor = 'AudioWorklet';
+      } catch (error) {
+        if (!this.allowPageFallback || generation !== this.generation) throw error;
+        // Some call sites block extension worklet modules with their CSP. Keep all DSP
+        // local and gated, using the same sample processor on the page's audio graph.
+        const fallback = context.createScriptProcessor(1024, 1, 1);
+        const gate = new SampleGate(receive);
+        fallback.onaudioprocess = (event) => {
+          if (generation !== this.generation) return;
+          try {
+            gate.process(
+              event.inputBuffer.getChannelData(0),
+              [event.outputBuffer.getChannelData(0)],
+              context.currentTime,
+            );
+            this.onPulse();
+          } catch {
+            this.onFailure('Audio processing failed. Output stopped for privacy.');
+          }
+        };
+        this.sampleGate = gate;
+        this.processor = 'Page audio processor (site CSP fallback)';
+        node = fallback;
+      }
       stream.getAudioTracks().forEach((track) => {
         track.onended = () => {
           if (generation === this.generation)
@@ -127,41 +160,24 @@ export class AudioEngine {
     }
   }
   gate(open: boolean) {
-    this.node?.port.postMessage({ type: 'gate', open });
-  }
-  async route(deviceId: string) {
-    if (this.sink) {
-      this.sink.pause();
-      this.sink.srcObject = null;
-      this.sink = undefined;
-    }
-    if (!deviceId) return;
-    const device = (await navigator.mediaDevices.enumerateDevices()).find(
-      (d) => d.deviceId === deviceId && d.kind === 'audiooutput',
-    );
-    if (!device || !/blackhole|snap vanish|loopback|vb-audio/i.test(device.label))
-      throw new Error('Choose a virtual loopback output. Physical speaker monitoring is blocked.');
-    if (!this.outputStream) throw new Error('Start the microphone first.');
-    this.sink = new Audio();
-    this.sink.srcObject = this.outputStream;
-    await (this.sink as HTMLAudioElement & { setSinkId(id: string): Promise<void> }).setSinkId(
-      deviceId,
-    );
-    await this.sink.play();
+    if (typeof AudioWorkletNode !== 'undefined' && this.node instanceof AudioWorkletNode)
+      this.node.port.postMessage({ type: 'gate', open });
+    if (this.sampleGate) this.sampleGate.open = open;
   }
   stop() {
     ++this.generation;
     this.gate(false);
-    this.sink?.pause();
-    if (this.sink) this.sink.srcObject = null;
-    this.sink = undefined;
     this.stream?.getTracks().forEach((t) => {
       t.onended = null;
       t.stop();
     });
     this.stream = undefined;
     this.outputStream?.getTracks().forEach((t) => t.stop());
+    if (typeof ScriptProcessorNode !== 'undefined' && this.node instanceof ScriptProcessorNode)
+      this.node.onaudioprocess = null;
     this.node?.disconnect();
+    this.sampleGate = undefined;
+    this.processor = 'Inactive';
     void this.context?.close();
     this.context = undefined;
     this.node = undefined;

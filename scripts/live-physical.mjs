@@ -21,7 +21,7 @@ try {
   page.on('pageerror', (error) => report.errors.push(error.message));
   await page.getByRole('button', { name: 'Enable Snap Vanish' }).click();
   await page.getByText('Vision ready', { exact: true }).waitFor({ timeout: 60000 });
-  console.log('Physical preview ready. No virtual output connected.');
+  console.log('Physical local preview ready. No call connected.');
   const start = Date.now();
   const duration = Number(process.env.PHYSICAL_SECONDS ?? 3600) * 1000;
   while (!stopping && Date.now() - start < duration) {

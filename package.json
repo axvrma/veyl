@@ -1,8 +1,8 @@
 {
   "name": "snap-vanish",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "Don't leave the meeting. Vanish. Local cinematic webcam effects.",
+  "description": "Local browser-call effects for Teams Web and Google Meet, with a desktop preview studio.",
   "author": "Snap Vanish",
   "license": "MIT",
   "main": "out/main/index.js",
@@ -19,12 +19,13 @@
     "test:e2e": "playwright test",
     "package": "pnpm build && electron-builder --mac dmg --arm64",
     "models": "node scripts/prepare-assets.mjs",
-    "native:check": "bash scripts/check-native.sh",
-    "native:doctor": "node scripts/native-doctor.mjs",
     "soak": "node scripts/soak.mjs",
     "typecheck": "tsc --noEmit",
     "format": "prettier --write \"src/**/*.{ts,css,html}\" \"tests/**/*.ts\" \"scripts/*.mjs\" \"*.ts\" \"*.json\" \"*.md\" \"docs/*.md\"",
-    "benchmark:memory": "node scripts/measure-memory.mjs"
+    "benchmark:memory": "node scripts/measure-memory.mjs",
+    "extension:build": "pnpm models && node scripts/build-extension.mjs",
+    "extension:package": "pnpm extension:build && node scripts/package-extension.mjs",
+    "test:extension": "playwright test --config playwright.extension.config.ts"
   },
   "dependencies": {
     "@angular/common": "21.2.27",
@@ -81,7 +82,7 @@
       "identity": null,
       "extendInfo": {
         "NSCameraUsageDescription": "Snap Vanish processes your camera locally to create cinematic effects.",
-        "NSMicrophoneUsageDescription": "Snap Vanish confirms finger snaps locally and gates your virtual audio."
+        "NSMicrophoneUsageDescription": "Snap Vanish confirms finger snaps locally and gates processed audio for local preview."
       },
       "icon": "assets/icon.icns"
     },

@@ -334,49 +334,13 @@
         </section>
         <section class="panel routing-panel">
           <div class="panel-heading">
-            <h3>Meeting output</h3>
-            <span class="tiny-badge">DEV BUILD</span>
+            <h3>Browser calls</h3>
+            <span class="tiny-badge">EXTENSION</span>
           </div>
-          <div class="device-health">
-            <span class="health-icon">▣</span>
-            <div>
-              <strong>Virtual camera</strong>
-              <small>
-                {{ nativeDevicePresent ? 'Camera discovered' : 'Extension not installed' }}
-              </small>
-            </div>
-            <i class="amber-dot"></i>
-          </div>
-          <div class="device-health">
-            <span class="health-icon">♩</span>
-            <div>
-              <strong>Virtual microphone</strong>
-              <small>
-                {{ virtualOutputs.length ? 'Loopback available' : 'No loopback device found' }}
-              </small>
-            </div>
-            <i [class.on]="!!audioOutput()" class="amber-dot"></i>
-          </div>
-          <select
-            aria-label="Virtual microphone route"
-            *ngIf="virtualOutputs.length"
-            [value]="audioOutput()"
-            (change)="route($event)"
-          >
-            <option value="">Do not route audio</option>
-            <option
-              *ngFor="let device of virtualOutputs; trackBy: trackDevice"
-              [value]="device.deviceId"
-            >
-              {{ device.label }}
-            </option>
-          </select>
-          <button *ngIf="nativeActivatable()" class="button secondary" (click)="activateCamera()">
-            Activate camera extension
-          </button>
           <p class="routing-note">
-            Preview processing is available. System-wide output needs the signed camera extension
-            and a virtual audio device.
+            Use the Snap Vanish Chrome extension for Teams Web and Google Meet. This studio is a
+            local preview. Your enabled meeting tab sends the processed camera and microphone
+            directly.
           </p>
         </section>
       </aside>
@@ -617,26 +581,8 @@
           <b>{{ engine.particleBudget | number }}</b>
         </div>
         <div>
-          <span>Native readback</span>
-          <b>
-            {{ engine.nativeReady ? (engine.nativeReadbackMs | number: '1.2-2') : 'Inactive' }} ms
-          </b>
-        </div>
-        <div>
-          <span>Native camera health</span>
-          <b class="amber">
-            {{
-              engine.nativeReady
-                ? 'Frame writer connected'
-                : nativeDevicePresent
-                  ? 'Camera discovered · transport disconnected'
-                  : 'Extension not installed'
-            }}
-          </b>
-        </div>
-        <div>
-          <span>Virtual audio route</span>
-          <b>{{ audioOutput() ? 'Loopback selected' : 'Disconnected · output not transmitted' }}</b>
+          <span>Audio processor</span>
+          <b>{{ engine.audio.processor }}</b>
         </div>
       </div>
       <div class="help-box">
