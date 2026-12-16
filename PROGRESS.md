@@ -41,3 +41,12 @@ The local macOS studio is implemented, packaged and tested on real hardware. The
 - Automatic gesture-calibration profile, optional inpainting and recorded human fixtures are absent. Windows/Linux directories are roadmaps only.
 
 Raw evidence and exact limits are in [performance](docs/PERFORMANCE.md), [acceptance](docs/ACCEPTANCE.md), and [native setup](docs/NATIVE.md).
+
+## System-level integration follow-up
+
+- User chose the native Snap Vanish Camera, not the installed OBS bridge, and confirmed no developer membership.
+- Verified Apple’s capability table: free Apple Developer accounts cannot provision System Extensions. An enrolled developer team/signing identity is the current external dependency. Enrollment/payment was not started.
+- Added `pnpm native:doctor` and a local readiness report; no extension, driver or security setting was changed.
+- Native sources rebuilt successfully: 90/90 concurrent frames; latest serial copy benchmark 0.468 ms/frame. Bundle fixture verified host usage-message insertion, extension/group metadata, helper placement and rejection of the wrong host app.
+- Fixed native bundling to validate all inputs before mutation and include the required system-install usage message on the host. This changes native preparation tooling, not the existing unsigned preview DMG.
+- Audio remains unconnected system-wide; the signed/notarized BlackHole installer was downloaded and verified, but not installed. Native signing, activation, virtual audio and consumer testing remain outstanding.

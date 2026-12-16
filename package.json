@@ -20,6 +20,7 @@
     "package": "pnpm build && electron-builder --mac dmg --arm64",
     "models": "node scripts/prepare-assets.mjs",
     "native:check": "bash scripts/check-native.sh",
+    "native:doctor": "node scripts/native-doctor.mjs",
     "soak": "node scripts/soak.mjs",
     "typecheck": "tsc --noEmit",
     "format": "prettier --write \"src/**/*.{ts,css,html}\" \"tests/**/*.ts\" \"scripts/*.mjs\" \"*.ts\" \"*.json\" \"*.md\" \"docs/*.md\"",

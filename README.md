@@ -38,6 +38,7 @@ No meeting audio is transmitted without a selected virtual loopback output. No s
 pnpm test          # deterministic gesture/state tests and real AudioWorklet sample logic
 pnpm test:e2e      # Electron synthetic-media flow, offline loading, GPU privacy pixel tests
 pnpm native:check # compile Swift/C integration + real shared-memory benchmark
+pnpm native:doctor # report native signing/device readiness without installing anything
 pnpm soak         # one-hour offline synthetic capture/vanish/reappear test
 pnpm package      # unsigned Apple Silicon .app + DMG in release/
 ```
