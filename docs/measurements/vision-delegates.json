@@ -1,0 +1,72 @@
+{
+  "at": "2026-12-16T08:38:34.330Z",
+  "source": "same physical camera, one capture stream, alternating CPU/GPU hand inference, no stored landmarks or frames",
+  "cpu": [
+    {
+      "latency": 123.5,
+      "hand": false
+    },
+    {
+      "latency": 26,
+      "hand": false
+    },
+    {
+      "latency": 25.200000017881393,
+      "hand": false
+    },
+    {
+      "latency": 24.599999994039536,
+      "hand": false
+    },
+    {
+      "latency": 24.69999998807907,
+      "hand": false
+    },
+    {
+      "latency": 25.200000017881393,
+      "hand": false
+    },
+    {
+      "latency": 24.30000001192093,
+      "hand": false
+    },
+    {
+      "latency": 23,
+      "hand": false
+    }
+  ],
+  "gpu": [
+    {
+      "latency": 6551.200000017881,
+      "hand": false
+    },
+    {
+      "latency": 14.900000005960464,
+      "hand": false
+    },
+    {
+      "latency": 14,
+      "hand": false
+    },
+    {
+      "latency": 13.900000005960464,
+      "hand": false
+    },
+    {
+      "latency": 15.599999994039536,
+      "hand": false
+    },
+    {
+      "latency": 15.200000017881393,
+      "hand": false
+    },
+    {
+      "latency": 14.700000017881393,
+      "hand": false
+    },
+    {
+      "latency": 12.599999994039536,
+      "hand": false
+    }
+  ]
+}

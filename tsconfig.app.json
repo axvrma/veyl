@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./out-tsc/app",
+    "types": ["vite/client"],
+    "noEmit": false
+  },
+  "files": ["src/renderer/main.ts"],
+  "include": ["src/**/*.d.ts"]
+}

@@ -1,0 +1,409 @@
+{
+  "build": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\" />\n    <meta\n      http-equiv=\"Content-Security-Policy\"\n      content=\"default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src 'self' ws://127.0.0.1:5173; worker-src 'self' blob:;\"\n    />\n    <title>Snap Vanish</title>\n    <script type=\"module\" crossorigin src=\"./assets/index-CUyUwPip.js\"></script>\n    <link rel=\"stylesheet\" crossorigin href=\"./assets/index-3MJZxkeG.css\">\n  </head>\n  <body>\n    <sv-app></sv-app>\n  </body>\n</html>\n",
+  "started": "2026-12-16T03:23:58.149Z",
+  "fixture": "Chromium synthetic camera and audio, no human or room fixture",
+  "requestedSeconds": 3600,
+  "completed": false,
+  "errors": [
+    "Error: page.waitForTimeout: Application exited"
+  ],
+  "samples": [
+    {
+      "elapsedSeconds": 5,
+      "metrics": "Live engineering data\nUpdated only while this panel is open.\nOUTPUT\n27.0 FPS\n\n30 FPS target\n\nGPU FRAME\n1.81 ms\n\nGPU timer query, when supported\n\nAPP MEMORY\n491 MB\n\nAll Electron processes, working set\n\nCPU\n5.0 %\n\nSum across app processes\n\nCamera capture\n20.0 FPS · 1280 × 720\nHand inference\n26.2 ms\nSegmentation inference\n10.4 ms\nAudio context latency estimate\n5.3 ms\nSnap state / confidence\nIDLE · 0%\nHand tracking\nNo hand in view\nLate output frames (> 70ms)\n0\nAdaptive particle ceiling\n29,000\nNative readback\nInactive ms\nNative camera health\nNot installed · signing required\nVirtual audio route\nDisconnected · output not transmitted\nMeasurements, not promises.\n\nInference timings exclude frame transfer. Audio latency is an API estimate, not an end-to-end measurement. Meeting transport and physical snap response need separate validation.",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.5089817769820884,
+          "memoryKB": 104272
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.8415135135135136,
+          "memoryKB": 73120
+        },
+        {
+          "type": "Utility",
+          "cpu": 0,
+          "memoryKB": 30784
+        },
+        {
+          "type": "Tab",
+          "cpu": 3.4563243243243242,
+          "memoryKB": 211904
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.17243243243243242,
+          "memoryKB": 35152
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.07167505578330133,
+          "memoryKB": 50624
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 40,
+      "metrics": "Live engineering data\nUpdated only while this panel is open.\nOUTPUT\n28.9 FPS\n\n30 FPS target\n\nGPU FRAME\n2.27 ms\n\nGPU timer query, when supported\n\nAPP MEMORY\n442 MB\n\nAll Electron processes, working set\n\nCPU\n6.2 %\n\nSum across app processes\n\nCamera capture\n20.0 FPS · 1280 × 720\nHand inference\n26.0 ms\nSegmentation inference\n9.8 ms\nAudio context latency estimate\n5.3 ms\nSnap state / confidence\nIDLE · 0%\nHand tracking\nNo hand in view\nLate output frames (> 70ms)\n0\nAdaptive particle ceiling\n29,000\nNative readback\nInactive ms\nNative camera health\nNot installed · signing required\nVirtual audio route\nDisconnected · output not transmitted\nMeasurements, not promises.\n\nInference timings exclude frame transfer. Audio latency is an API estimate, not an end-to-end measurement. Meeting transport and physical snap response need separate validation.",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.14763545909405945,
+          "memoryKB": 89744
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.9931220748644826,
+          "memoryKB": 69152
+        },
+        {
+          "type": "Utility",
+          "cpu": 0,
+          "memoryKB": 28416
+        },
+        {
+          "type": "Tab",
+          "cpu": 4.568108677697719,
+          "memoryKB": 191136
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.16968701645133424,
+          "memoryKB": 31072
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.089111119548915,
+          "memoryKB": 43504
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 74,
+      "metrics": "Live engineering data\nUpdated only while this panel is open.\nOUTPUT\n29.0 FPS\n\n30 FPS target\n\nGPU FRAME\n0.89 ms\n\nGPU timer query, when supported\n\nAPP MEMORY\n292 MB\n\nAll Electron processes, working set\n\nCPU\n7.8 %\n\nSum across app processes\n\nCamera capture\n20.0 FPS · 1280 × 720\nHand inference\n43.2 ms\nSegmentation inference\n14.0 ms\nAudio context latency estimate\n5.3 ms\nSnap state / confidence\nIDLE · 0%\nHand tracking\nNo hand in view\nLate output frames (> 70ms)\n0\nAdaptive particle ceiling\n29,000\nNative readback\nInactive ms\nNative camera health\nNot installed · signing required\nVirtual audio route\nDisconnected · output not transmitted\nMeasurements, not promises.\n\nInference timings exclude frame transfer. Audio latency is an API estimate, not an end-to-end measurement. Meeting transport and physical snap response need separate validation.",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.2530726924024089,
+          "memoryKB": 65296
+        },
+        {
+          "type": "GPU",
+          "cpu": 1.1176244438472334,
+          "memoryKB": 51952
+        },
+        {
+          "type": "Utility",
+          "cpu": 0,
+          "memoryKB": 19664
+        },
+        {
+          "type": "Tab",
+          "cpu": 3.8821614680542904,
+          "memoryKB": 111776
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.192060742709531,
+          "memoryKB": 23056
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.13075470007615692,
+          "memoryKB": 31856
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 109,
+      "metrics": "Live engineering data\nUpdated only while this panel is open.\nOUTPUT\n27.1 FPS\n\n30 FPS target\n\nGPU FRAME\n7.83 ms\n\nGPU timer query, when supported\n\nAPP MEMORY\n342 MB\n\nAll Electron processes, working set\n\nCPU\n7.0 %\n\nSum across app processes\n\nCamera capture\n20.0 FPS · 1280 × 720\nHand inference\n29.7 ms\nSegmentation inference\n13.3 ms\nAudio context latency estimate\n5.3 ms\nSnap state / confidence\nIDLE · 0%\nHand tracking\nNo hand in view\nLate output frames (> 70ms)\n0\nAdaptive particle ceiling\n29,000\nNative readback\nInactive ms\nNative camera health\nNot installed · signing required\nVirtual audio route\nDisconnected · output not transmitted\nMeasurements, not promises.\n\nInference timings exclude frame transfer. Audio latency is an API estimate, not an end-to-end measurement. Meeting transport and physical snap response need separate validation.",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.24405407849520708,
+          "memoryKB": 69936
+        },
+        {
+          "type": "GPU",
+          "cpu": 1.5901651203588159,
+          "memoryKB": 55840
+        },
+        {
+          "type": "Utility",
+          "cpu": 0,
+          "memoryKB": 18832
+        },
+        {
+          "type": "Tab",
+          "cpu": 7.4402070711637585,
+          "memoryKB": 155984
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.19237377025462962,
+          "memoryKB": 21280
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.10364486319330163,
+          "memoryKB": 30272
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 144,
+      "metrics": "Live engineering data\nUpdated only while this panel is open.\nOUTPUT\n29.0 FPS\n\n30 FPS target\n\nGPU FRAME\n0.88 ms\n\nGPU timer query, when supported\n\nAPP MEMORY\n294 MB\n\nAll Electron processes, working set\n\nCPU\n8.4 %\n\nSum across app processes\n\nCamera capture\n20.0 FPS · 1280 × 720\nHand inference\n43.6 ms\nSegmentation inference\n51.8 ms\nAudio context latency estimate\n5.3 ms\nSnap state / confidence\nIDLE · 0%\nHand tracking\nNo hand in view\nLate output frames (> 70ms)\n0\nAdaptive particle ceiling\n29,000\nNative readback\nInactive ms\nNative camera health\nNot installed · signing required\nVirtual audio route\nDisconnected · output not transmitted\nMeasurements, not promises.\n\nInference timings exclude frame transfer. Audio latency is an API estimate, not an end-to-end measurement. Meeting transport and physical snap response need separate validation.",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.39963883502054903,
+          "memoryKB": 56368
+        },
+        {
+          "type": "GPU",
+          "cpu": 1.5086686177357518,
+          "memoryKB": 51344
+        },
+        {
+          "type": "Utility",
+          "cpu": 0,
+          "memoryKB": 17344
+        },
+        {
+          "type": "Tab",
+          "cpu": 7.325244315605076,
+          "memoryKB": 130048
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.2221545546684685,
+          "memoryKB": 19984
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.14188762766553187,
+          "memoryKB": 27856
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 179,
+      "metrics": "Live engineering data\nUpdated only while this panel is open.\nOUTPUT\n30.0 FPS\n\n30 FPS target\n\nGPU FRAME\n2.17 ms\n\nGPU timer query, when supported\n\nAPP MEMORY\n327 MB\n\nAll Electron processes, working set\n\nCPU\n6.8 %\n\nSum across app processes\n\nCamera capture\n20.0 FPS · 1280 × 720\nHand inference\n29.0 ms\nSegmentation inference\n9.8 ms\nAudio context latency estimate\n5.3 ms\nSnap state / confidence\nIDLE · 0%\nHand tracking\nNo hand in view\nLate output frames (> 70ms)\n0\nAdaptive particle ceiling\n29,000\nNative readback\nInactive ms\nNative camera health\nNot installed · signing required\nVirtual audio route\nDisconnected · output not transmitted\nMeasurements, not promises.\n\nInference timings exclude frame transfer. Audio latency is an API estimate, not an end-to-end measurement. Meeting transport and physical snap response need separate validation.",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.2164631073565388,
+          "memoryKB": 63872
+        },
+        {
+          "type": "GPU",
+          "cpu": 1.1667292647624632,
+          "memoryKB": 53440
+        },
+        {
+          "type": "Utility",
+          "cpu": 0,
+          "memoryKB": 16288
+        },
+        {
+          "type": "Tab",
+          "cpu": 5.638864464838527,
+          "memoryKB": 154944
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.19679180137193308,
+          "memoryKB": 19424
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.092385679876178,
+          "memoryKB": 27520
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 214,
+      "metrics": "Live engineering data\nUpdated only while this panel is open.\nOUTPUT\n30.0 FPS\n\n30 FPS target\n\nGPU FRAME\n1.20 ms\n\nGPU timer query, when supported\n\nAPP MEMORY\n363 MB\n\nAll Electron processes, working set\n\nCPU\n4.6 %\n\nSum across app processes\n\nCamera capture\n20.0 FPS · 1280 × 720\nHand inference\n24.9 ms\nSegmentation inference\n9.1 ms\nAudio context latency estimate\n5.3 ms\nSnap state / confidence\nIDLE · 0%\nHand tracking\nNo hand in view\nLate output frames (> 70ms)\n0\nAdaptive particle ceiling\n29,000\nNative readback\nInactive ms\nNative camera health\nNot installed · signing required\nVirtual audio route\nDisconnected · output not transmitted\nMeasurements, not promises.\n\nInference timings exclude frame transfer. Audio latency is an API estimate, not an end-to-end measurement. Meeting transport and physical snap response need separate validation.",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.23856887505045263,
+          "memoryKB": 64144
+        },
+        {
+          "type": "GPU",
+          "cpu": 1.2196323204366795,
+          "memoryKB": 60128
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.06643057584377643,
+          "memoryKB": 18080
+        },
+        {
+          "type": "Tab",
+          "cpu": 3.8728773652901776,
+          "memoryKB": 182128
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.18740269475464663,
+          "memoryKB": 19744
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.09357941877450604,
+          "memoryKB": 28096
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 249,
+      "metrics": "Live engineering data\nUpdated only while this panel is open.\nOUTPUT\n28.0 FPS\n\n30 FPS target\n\nGPU FRAME\n3.65 ms\n\nGPU timer query, when supported\n\nAPP MEMORY\n317 MB\n\nAll Electron processes, working set\n\nCPU\n11.9 %\n\nSum across app processes\n\nCamera capture\n20.0 FPS · 1280 × 720\nHand inference\n50.7 ms\nSegmentation inference\n19.5 ms\nAudio context latency estimate\n5.3 ms\nSnap state / confidence\nIDLE · 0%\nHand tracking\nNo hand in view\nLate output frames (> 70ms)\n0\nAdaptive particle ceiling\n29,000\nNative readback\nInactive ms\nNative camera health\nNot installed · signing required\nVirtual audio route\nDisconnected · output not transmitted\nMeasurements, not promises.\n\nInference timings exclude frame transfer. Audio latency is an API estimate, not an end-to-end measurement. Meeting transport and physical snap response need separate validation.",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.25363334735268,
+          "memoryKB": 57152
+        },
+        {
+          "type": "GPU",
+          "cpu": 1.8397347152585497,
+          "memoryKB": 52640
+        },
+        {
+          "type": "Utility",
+          "cpu": 0,
+          "memoryKB": 14960
+        },
+        {
+          "type": "Tab",
+          "cpu": 10.491313662388205,
+          "memoryKB": 155008
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.2262861473116972,
+          "memoryKB": 18128
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.1153097692869038,
+          "memoryKB": 27376
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 284,
+      "metrics": "Live engineering data\nUpdated only while this panel is open.\nOUTPUT\n30.0 FPS\n\n30 FPS target\n\nGPU FRAME\n1.07 ms\n\nGPU timer query, when supported\n\nAPP MEMORY\n306 MB\n\nAll Electron processes, working set\n\nCPU\n11.2 %\n\nSum across app processes\n\nCamera capture\n20.0 FPS · 1280 × 720\nHand inference\n68.9 ms\nSegmentation inference\n26.5 ms\nAudio context latency estimate\n5.3 ms\nSnap state / confidence\nIDLE · 0%\nHand tracking\nNo hand in view\nLate output frames (> 70ms)\n0\nAdaptive particle ceiling\n29,000\nNative readback\nInactive ms\nNative camera health\nNot installed · signing required\nVirtual audio route\nDisconnected · output not transmitted\nMeasurements, not promises.\n\nInference timings exclude frame transfer. Audio latency is an API estimate, not an end-to-end measurement. Meeting transport and physical snap response need separate validation.",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.49371633752244165,
+          "memoryKB": 52592
+        },
+        {
+          "type": "GPU",
+          "cpu": 1.8648813507628963,
+          "memoryKB": 53328
+        },
+        {
+          "type": "Utility",
+          "cpu": 0,
+          "memoryKB": 13904
+        },
+        {
+          "type": "Tab",
+          "cpu": 8.260372081196762,
+          "memoryKB": 151632
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.1969513332090248,
+          "memoryKB": 17280
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.19059626223672502,
+          "memoryKB": 26096
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 319,
+      "metrics": "Live engineering data\nUpdated only while this panel is open.\nOUTPUT\n30.0 FPS\n\n30 FPS target\n\nGPU FRAME\n2.57 ms\n\nGPU timer query, when supported\n\nAPP MEMORY\n333 MB\n\nAll Electron processes, working set\n\nCPU\n7.3 %\n\nSum across app processes\n\nCamera capture\n20.0 FPS · 1280 × 720\nHand inference\n31.9 ms\nSegmentation inference\n12.6 ms\nAudio context latency estimate\n5.3 ms\nSnap state / confidence\nIDLE · 0%\nHand tracking\nNo hand in view\nLate output frames (> 70ms)\n0\nAdaptive particle ceiling\n29,000\nNative readback\nInactive ms\nNative camera health\nNot installed · signing required\nVirtual audio route\nDisconnected · output not transmitted\nMeasurements, not promises.\n\nInference timings exclude frame transfer. Audio latency is an API estimate, not an end-to-end measurement. Meeting transport and physical snap response need separate validation.",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.18193725942669076,
+          "memoryKB": 58736
+        },
+        {
+          "type": "GPU",
+          "cpu": 1.1726839462510992,
+          "memoryKB": 59680
+        },
+        {
+          "type": "Utility",
+          "cpu": 0,
+          "memoryKB": 14704
+        },
+        {
+          "type": "Tab",
+          "cpu": 6.938074478949956,
+          "memoryKB": 162624
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.17919960661194537,
+          "memoryKB": 18048
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.08108593690899463,
+          "memoryKB": 27200
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 353,
+      "metrics": "Live engineering data\nUpdated only while this panel is open.\nOUTPUT\n30.0 FPS\n\n30 FPS target\n\nGPU FRAME\n0.96 ms\n\nGPU timer query, when supported\n\nAPP MEMORY\n323 MB\n\nAll Electron processes, working set\n\nCPU\n8.2 %\n\nSum across app processes\n\nCamera capture\n20.0 FPS · 1280 × 720\nHand inference\n42.6 ms\nSegmentation inference\n15.0 ms\nAudio context latency estimate\n5.3 ms\nSnap state / confidence\nIDLE · 0%\nHand tracking\nNo hand in view\nLate output frames (> 70ms)\n0\nAdaptive particle ceiling\n29,000\nNative readback\nInactive ms\nNative camera health\nNot installed · signing required\nVirtual audio route\nDisconnected · output not transmitted\nMeasurements, not promises.\n\nInference timings exclude frame transfer. Audio latency is an API estimate, not an end-to-end measurement. Meeting transport and physical snap response need separate validation.",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.24080762108327727,
+          "memoryKB": 56512
+        },
+        {
+          "type": "GPU",
+          "cpu": 1.3615810364039895,
+          "memoryKB": 54880
+        },
+        {
+          "type": "Utility",
+          "cpu": 0,
+          "memoryKB": 13904
+        },
+        {
+          "type": "Tab",
+          "cpu": 7.5358020487239195,
+          "memoryKB": 162464
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.23743350941451474,
+          "memoryKB": 17744
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.1205462308598351,
+          "memoryKB": 26048
+        }
+      ]
+    }
+  ],
+  "finished": "2026-12-16T03:30:24.911Z"
+}

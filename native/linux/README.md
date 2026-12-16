@@ -1,0 +1,1 @@
+Linux is not implemented or tested. Future work: user-authorized v4l2loopback camera output, PipeWire virtual audio source, Wayland/X11 integration, packaging and device permission testing. No kernel module installation is automatic.

@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-16T09:07:15.942Z",
+  "processes": [
+    {
+      "pid": 72547,
+      "parent": 72546,
+      "rssKB": 83376,
+      "component": "Snap Vanish"
+    },
+    {
+      "pid": 72560,
+      "parent": 72547,
+      "rssKB": 78256,
+      "component": "Snap Vanish Helper"
+    },
+    {
+      "pid": 72561,
+      "parent": 72547,
+      "rssKB": 24896,
+      "component": "Snap Vanish Helper"
+    },
+    {
+      "pid": 72562,
+      "parent": 72547,
+      "rssKB": 162160,
+      "component": "Snap Vanish Helper (Renderer)"
+    },
+    {
+      "pid": 72569,
+      "parent": 72547,
+      "rssKB": 30368,
+      "component": "Snap Vanish Helper"
+    },
+    {
+      "pid": 72570,
+      "parent": 72547,
+      "rssKB": 87280,
+      "component": "Snap Vanish Helper"
+    }
+  ],
+  "rssTotalMB": 455.40625,
+  "footprint": "================================================================================\nSnap Vanish Helper (Renderer) [72562]: 64-bit    Footprint: 286 MB (16384 bytes per page)\n================================================================================\n\nAuxiliary data:\n    phys_footprint: 286 MB\n    phys_footprint_peak: 382 MB\n\n================================================================================\nSnap Vanish Helper [72560]: 64-bit    Footprint: 194 MB (16384 bytes per page)\n================================================================================\n\nAuxiliary data:\n    phys_footprint: 194 MB\n    phys_footprint_peak: 221 MB\n\n================================================================================\nSnap Vanish Helper [72570]: 64-bit    Footprint: 140 MB (16384 bytes per page)\n================================================================================\n\nAuxiliary data:\n    neural: 32 MB\n    neural_peak: 85 MB\n    phys_footprint: 140 MB\n    phys_footprint_peak: 151 MB\n\n================================================================================\nSnap Vanish [72547]: 64-bit    Footprint: 47 MB (16384 bytes per page)\n================================================================================\n\nAuxiliary data:\n    phys_footprint: 47 MB\n    phys_footprint_peak: 49 MB\n\n================================================================================\nSnap Vanish Helper [72569]: 64-bit    Footprint: 8625 KB (16384 bytes per page)\n================================================================================\n\nAuxiliary data:\n    phys_footprint: 8625 KB\n    phys_footprint_peak: 8785 KB\n\n================================================================================\nSnap Vanish Helper [72561]: 64-bit    Footprint: 6929 KB (16384 bytes per page)\n================================================================================\n\nAuxiliary data:\n    phys_footprint: 6929 KB\n    phys_footprint_peak: 6977 KB\n\n================================================================================\nSummary Footprint: 676 MB\n================================================================================\n\n"
+}

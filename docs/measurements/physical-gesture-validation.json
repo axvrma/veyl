@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-16",
+  "source": "user-reported physical testing at FaceTime camera; no stored images, audio or landmarks",
+  "initial": {
+    "disappearance": true,
+    "return": false,
+    "userFeedback": "The first worked, but the second did not"
+  },
+  "updated": {
+    "userConfirmedDisappearanceAndReturn": true,
+    "userFeedback": "Yes it worked in my testing."
+  },
+  "changes": [
+    "GPU hand inference with explicit OffscreenCanvas and CPU initialization fallback",
+    "independent inference scheduling",
+    "high-confidence contact followed by fast release and matching sound",
+    "held-contact freshness, tracking-gap and animation guards"
+  ],
+  "limits": [
+    "not a measured accuracy study",
+    "no quantified false-positive rate",
+    "no end-to-end trigger latency",
+    "not meeting transmission validation",
+    "later startup-watchdog adjustment covered by synthetic regression and packaged capture probe"
+  ]
+}

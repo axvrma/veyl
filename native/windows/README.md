@@ -1,0 +1,1 @@
+Windows is not implemented or tested. Future work: Media Foundation virtual camera on supported Windows releases, native low-latency virtual audio driver, installer signing, device isolation, and actual Teams/Zoom/Discord/OBS validation. Reuse the TypeScript engine and platform-neutral binary frame contract.

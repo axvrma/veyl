@@ -1,0 +1,4455 @@
+{
+  "started": "2026-12-16T03:32:13.377Z",
+  "source": "physical camera and microphone, packaged app, no audio/video recordings",
+  "samples": [
+    {
+      "elapsedSeconds": 0,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0,
+          "memoryKB": 115376
+        },
+        {
+          "type": "GPU",
+          "cpu": 0,
+          "memoryKB": 82288
+        },
+        {
+          "type": "Utility",
+          "cpu": 0,
+          "memoryKB": 35936
+        },
+        {
+          "type": "Tab",
+          "cpu": 0,
+          "memoryKB": 234128
+        },
+        {
+          "type": "Utility",
+          "cpu": 0,
+          "memoryKB": 39776
+        },
+        {
+          "type": "Utility",
+          "cpu": 0,
+          "memoryKB": 82864
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 30,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.4548753857876936,
+          "memoryKB": 65008
+        },
+        {
+          "type": "GPU",
+          "cpu": 3.018528121152489,
+          "memoryKB": 51072
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.002060448652728212,
+          "memoryKB": 20832
+        },
+        {
+          "type": "Tab",
+          "cpu": 14.009547906976866,
+          "memoryKB": 135328
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.35779106569546637,
+          "memoryKB": 22256
+        },
+        {
+          "type": "Utility",
+          "cpu": 3.0356694531144384,
+          "memoryKB": 52896
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 61,
+      "status": "Invisible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.4986313619512814,
+          "memoryKB": 70416
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.89008393429811,
+          "memoryKB": 54752
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0022352272680498816,
+          "memoryKB": 19712
+        },
+        {
+          "type": "Tab",
+          "cpu": 12.844280173525663,
+          "memoryKB": 138176
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3446294579612159,
+          "memoryKB": 21872
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.8609082149773013,
+          "memoryKB": 55312
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 91,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.7837856961465637,
+          "memoryKB": 81616
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.778751023079121,
+          "memoryKB": 59536
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.002940258571055464,
+          "memoryKB": 16960
+        },
+        {
+          "type": "Tab",
+          "cpu": 13.68036018060141,
+          "memoryKB": 189360
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3420827539919443,
+          "memoryKB": 20992
+        },
+        {
+          "type": "Utility",
+          "cpu": 3.5958545086626477,
+          "memoryKB": 99680
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 121,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 29 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.2265256702407648,
+          "memoryKB": 78224
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.719669998726419,
+          "memoryKB": 54032
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0010277530950597216,
+          "memoryKB": 17632
+        },
+        {
+          "type": "Tab",
+          "cpu": 14.818377724574635,
+          "memoryKB": 149504
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3383928435602671,
+          "memoryKB": 20000
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.3929599781632498,
+          "memoryKB": 62192
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 151,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.910710561689724,
+          "memoryKB": 56336
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.500279730857817,
+          "memoryKB": 46848
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0084283581273335,
+          "memoryKB": 16416
+        },
+        {
+          "type": "Tab",
+          "cpu": 11.475316825219306,
+          "memoryKB": 128496
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3407042872171224,
+          "memoryKB": 18304
+        },
+        {
+          "type": "Utility",
+          "cpu": 5.615049364247723,
+          "memoryKB": 54592
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 182,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 29 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.1581099110691772,
+          "memoryKB": 55888
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.918396711007587,
+          "memoryKB": 45440
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0025978203384232905,
+          "memoryKB": 15072
+        },
+        {
+          "type": "Tab",
+          "cpu": 11.270935876203072,
+          "memoryKB": 125328
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3374964140730164,
+          "memoryKB": 18240
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.8164326642000255,
+          "memoryKB": 53232
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 212,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 29 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.14985926672187702,
+          "memoryKB": 58480
+        },
+        {
+          "type": "GPU",
+          "cpu": 3.044508068389892,
+          "memoryKB": 52288
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0028187746838504615,
+          "memoryKB": 16192
+        },
+        {
+          "type": "Tab",
+          "cpu": 12.93715211738298,
+          "memoryKB": 135472
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.33352353713422206,
+          "memoryKB": 18224
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.838232545459327,
+          "memoryKB": 53136
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 242,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 29 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10786119387054544,
+          "memoryKB": 51664
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.927861370944845,
+          "memoryKB": 49936
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0011799661949194343,
+          "memoryKB": 15008
+        },
+        {
+          "type": "Tab",
+          "cpu": 11.283539323061019,
+          "memoryKB": 114560
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.32335279064884603,
+          "memoryKB": 17536
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.842081623097705,
+          "memoryKB": 53360
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 273,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.17630950960447092,
+          "memoryKB": 63936
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.758565219627399,
+          "memoryKB": 47200
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.002721450037874369,
+          "memoryKB": 15008
+        },
+        {
+          "type": "Tab",
+          "cpu": 9.655429650644818,
+          "memoryKB": 131792
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.34030751491824357,
+          "memoryKB": 17648
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7757964288363288,
+          "memoryKB": 53296
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 303,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10692895107403629,
+          "memoryKB": 48272
+        },
+        {
+          "type": "GPU",
+          "cpu": 3.0866201390329353,
+          "memoryKB": 46080
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0013769771665209183,
+          "memoryKB": 14784
+        },
+        {
+          "type": "Tab",
+          "cpu": 13.427443938315664,
+          "memoryKB": 117728
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3348068918762201,
+          "memoryKB": 16608
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.8596659526179027,
+          "memoryKB": 53232
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 333,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10868413555185243,
+          "memoryKB": 49216
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.8144862405317417,
+          "memoryKB": 46480
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0015239563968018257,
+          "memoryKB": 14752
+        },
+        {
+          "type": "Tab",
+          "cpu": 10.623976645542102,
+          "memoryKB": 124272
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.323009276876301,
+          "memoryKB": 16880
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.8331116413787538,
+          "memoryKB": 49968
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 363,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10668374002404579,
+          "memoryKB": 51744
+        },
+        {
+          "type": "GPU",
+          "cpu": 3.056455749072511,
+          "memoryKB": 46496
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0012320368120490562,
+          "memoryKB": 14752
+        },
+        {
+          "type": "Tab",
+          "cpu": 12.318772643311613,
+          "memoryKB": 129296
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3275119999129499,
+          "memoryKB": 16944
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.8186070933500444,
+          "memoryKB": 50944
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 393,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10652876274106589,
+          "memoryKB": 46000
+        },
+        {
+          "type": "GPU",
+          "cpu": 3.039107280876803,
+          "memoryKB": 45664
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0019195020378892952,
+          "memoryKB": 14576
+        },
+        {
+          "type": "Tab",
+          "cpu": 12.227158015315837,
+          "memoryKB": 127120
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.32084625117227356,
+          "memoryKB": 16784
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.8453022667915724,
+          "memoryKB": 49376
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 424,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.16042332063502474,
+          "memoryKB": 51760
+        },
+        {
+          "type": "GPU",
+          "cpu": 3.0781222600858307,
+          "memoryKB": 44240
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0023960392245202175,
+          "memoryKB": 14064
+        },
+        {
+          "type": "Tab",
+          "cpu": 12.633162484471429,
+          "memoryKB": 120304
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3435579032804283,
+          "memoryKB": 16640
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.8517649083063799,
+          "memoryKB": 50016
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 454,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 27 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.18815152146830433,
+          "memoryKB": 48432
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.669202409208465,
+          "memoryKB": 44192
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0036940307155576323,
+          "memoryKB": 14016
+        },
+        {
+          "type": "Tab",
+          "cpu": 9.052293697880891,
+          "memoryKB": 107840
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.33928112475231353,
+          "memoryKB": 16272
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7672987682149768,
+          "memoryKB": 51552
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 485,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 27 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.15130560901915752,
+          "memoryKB": 59616
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.7875407863137447,
+          "memoryKB": 46672
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.001322323147166753,
+          "memoryKB": 14800
+        },
+        {
+          "type": "Tab",
+          "cpu": 11.842099285988072,
+          "memoryKB": 137488
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3226347040298262,
+          "memoryKB": 17072
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.792017067552106,
+          "memoryKB": 52448
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 515,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 27 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10504774577824466,
+          "memoryKB": 57136
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.9535407088667642,
+          "memoryKB": 48864
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0004618497629243273,
+          "memoryKB": 14720
+        },
+        {
+          "type": "Tab",
+          "cpu": 14.009714490500782,
+          "memoryKB": 153344
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3284804434333211,
+          "memoryKB": 17104
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.8030307313431098,
+          "memoryKB": 53264
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 545,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 29 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10525543285717763,
+          "memoryKB": 52784
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.976694519538461,
+          "memoryKB": 47952
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0008348396515241125,
+          "memoryKB": 15312
+        },
+        {
+          "type": "Tab",
+          "cpu": 13.929723480709365,
+          "memoryKB": 145712
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.32527838495806655,
+          "memoryKB": 16784
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7830351744860917,
+          "memoryKB": 52704
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 575,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 25 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10054441769342021,
+          "memoryKB": 52288
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.9565186505654806,
+          "memoryKB": 48672
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0008865066692770751,
+          "memoryKB": 15936
+        },
+        {
+          "type": "Tab",
+          "cpu": 14.786234588528426,
+          "memoryKB": 155008
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3297755597836711,
+          "memoryKB": 17008
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7692381187611783,
+          "memoryKB": 52608
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 605,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 28 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10101255894521384,
+          "memoryKB": 53488
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.946743556770481,
+          "memoryKB": 49056
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0002704655452693579,
+          "memoryKB": 15376
+        },
+        {
+          "type": "Tab",
+          "cpu": 14.38321450235977,
+          "memoryKB": 161360
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.33471731100887064,
+          "memoryKB": 16912
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7948789176269169,
+          "memoryKB": 52368
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 635,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 28 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10450688989159738,
+          "memoryKB": 56672
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.871295785953195,
+          "memoryKB": 49216
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00037691013563772696,
+          "memoryKB": 15936
+        },
+        {
+          "type": "Tab",
+          "cpu": 14.591401044637188,
+          "memoryKB": 166912
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.330804671746255,
+          "memoryKB": 17072
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.8095618460296918,
+          "memoryKB": 54096
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 665,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 27 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10082510788099175,
+          "memoryKB": 56096
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.9482719521717295,
+          "memoryKB": 49904
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0002569029532064553,
+          "memoryKB": 15376
+        },
+        {
+          "type": "Tab",
+          "cpu": 14.640938923401444,
+          "memoryKB": 168144
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3329565571955637,
+          "memoryKB": 16912
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7879526081973325,
+          "memoryKB": 52864
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 695,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 28 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10145382746421366,
+          "memoryKB": 53680
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.938740348652332,
+          "memoryKB": 48800
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0003714042076932301,
+          "memoryKB": 14800
+        },
+        {
+          "type": "Tab",
+          "cpu": 14.321577622007162,
+          "memoryKB": 153456
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3326831152813922,
+          "memoryKB": 16592
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7704156533702253,
+          "memoryKB": 54256
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 725,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 28 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10767558282505925,
+          "memoryKB": 50304
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.9130456006579872,
+          "memoryKB": 46400
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0003212178076095733,
+          "memoryKB": 14080
+        },
+        {
+          "type": "Tab",
+          "cpu": 12.996946766893267,
+          "memoryKB": 124784
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.32651289754363916,
+          "memoryKB": 16480
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.825506765820679,
+          "memoryKB": 49456
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 755,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 25 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.14466954412544092,
+          "memoryKB": 65136
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.8332732229047015,
+          "memoryKB": 46448
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0007562192165266927,
+          "memoryKB": 14048
+        },
+        {
+          "type": "Tab",
+          "cpu": 12.055200153501298,
+          "memoryKB": 126320
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3153133421671178,
+          "memoryKB": 16480
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.802013033176417,
+          "memoryKB": 54384
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 785,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 29 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.15072115560031232,
+          "memoryKB": 53632
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.6498505266890993,
+          "memoryKB": 46320
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0012964974054959946,
+          "memoryKB": 13904
+        },
+        {
+          "type": "Tab",
+          "cpu": 9.962373425590828,
+          "memoryKB": 130464
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3110786176058595,
+          "memoryKB": 17088
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.81568197179364,
+          "memoryKB": 52320
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 815,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 29 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.1341656852626566,
+          "memoryKB": 60976
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.727094074932138,
+          "memoryKB": 47056
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0002768086895253404,
+          "memoryKB": 13904
+        },
+        {
+          "type": "Tab",
+          "cpu": 11.049961057405966,
+          "memoryKB": 134400
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.28694806497609854,
+          "memoryKB": 16544
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7504005603651458,
+          "memoryKB": 51440
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 845,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.1045792331096235,
+          "memoryKB": 62064
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.9650348079415862,
+          "memoryKB": 49152
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0004019804809252904,
+          "memoryKB": 14736
+        },
+        {
+          "type": "Tab",
+          "cpu": 13.593383312275705,
+          "memoryKB": 157232
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.31293009228012575,
+          "memoryKB": 17264
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7381868097698618,
+          "memoryKB": 53792
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 875,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 27 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10176207655814766,
+          "memoryKB": 60368
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.9730019977607225,
+          "memoryKB": 49456
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00030189651976690157,
+          "memoryKB": 13952
+        },
+        {
+          "type": "Tab",
+          "cpu": 13.979522952482633,
+          "memoryKB": 158640
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3185357536530139,
+          "memoryKB": 16864
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7701984138484945,
+          "memoryKB": 52496
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 905,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 27 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.101396891126667,
+          "memoryKB": 62208
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.9646038440148708,
+          "memoryKB": 49760
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00042185541891234227,
+          "memoryKB": 14736
+        },
+        {
+          "type": "Tab",
+          "cpu": 14.393101844320453,
+          "memoryKB": 162560
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.32858120801201374,
+          "memoryKB": 17248
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7667612596682838,
+          "memoryKB": 53952
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 935,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 24 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10128057891519222,
+          "memoryKB": 59712
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.8670283295785652,
+          "memoryKB": 48512
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0002452494637572591,
+          "memoryKB": 13904
+        },
+        {
+          "type": "Tab",
+          "cpu": 14.290279819864852,
+          "memoryKB": 169744
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.33254884917451366,
+          "memoryKB": 16720
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.8019906371122687,
+          "memoryKB": 52112
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 965,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.609673650249977,
+          "memoryKB": 83760
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.780435194282722,
+          "memoryKB": 54192
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0030956902831774367,
+          "memoryKB": 15856
+        },
+        {
+          "type": "Tab",
+          "cpu": 12.606244095932109,
+          "memoryKB": 271360
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.33015464672482076,
+          "memoryKB": 21024
+        },
+        {
+          "type": "Utility",
+          "cpu": 3.6253741350680273,
+          "memoryKB": 113136
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 995,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.09337215618856734,
+          "memoryKB": 75664
+        },
+        {
+          "type": "GPU",
+          "cpu": 3.132768183836135,
+          "memoryKB": 53472
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0006225611499869662,
+          "memoryKB": 15600
+        },
+        {
+          "type": "Tab",
+          "cpu": 15.113384047955424,
+          "memoryKB": 196832
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.35765899513918786,
+          "memoryKB": 19968
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7730513100065959,
+          "memoryKB": 88272
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1026,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.09613262183662351,
+          "memoryKB": 72288
+        },
+        {
+          "type": "GPU",
+          "cpu": 3.0433699624923003,
+          "memoryKB": 58992
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0006955130886578189,
+          "memoryKB": 15872
+        },
+        {
+          "type": "Tab",
+          "cpu": 13.6054623899682,
+          "memoryKB": 166288
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.30913470286782,
+          "memoryKB": 19280
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7622636845465134,
+          "memoryKB": 67520
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1056,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.0898813514224006,
+          "memoryKB": 66528
+        },
+        {
+          "type": "GPU",
+          "cpu": 3.0877741566457777,
+          "memoryKB": 52544
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00038453193491109507,
+          "memoryKB": 14704
+        },
+        {
+          "type": "Tab",
+          "cpu": 14.610213445511098,
+          "memoryKB": 164176
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3198848798796509,
+          "memoryKB": 18464
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7726852619278535,
+          "memoryKB": 67472
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1086,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.09083753768329111,
+          "memoryKB": 67696
+        },
+        {
+          "type": "GPU",
+          "cpu": 3.0771436263480783,
+          "memoryKB": 57216
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0004516753049187133,
+          "memoryKB": 15440
+        },
+        {
+          "type": "Tab",
+          "cpu": 13.97041694338982,
+          "memoryKB": 162992
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.30037228509233094,
+          "memoryKB": 18960
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7542242097830893,
+          "memoryKB": 64528
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1116,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 29 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.1006302121683303,
+          "memoryKB": 56928
+        },
+        {
+          "type": "GPU",
+          "cpu": 3.033700551440041,
+          "memoryKB": 48112
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0012915983260235425,
+          "memoryKB": 15280
+        },
+        {
+          "type": "Tab",
+          "cpu": 12.728264763016588,
+          "memoryKB": 128864
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.29127925346676387,
+          "memoryKB": 17440
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7671185636886768,
+          "memoryKB": 53888
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1147,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.11089107772564619,
+          "memoryKB": 54800
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.9245057051320598,
+          "memoryKB": 48960
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0014614205514640014,
+          "memoryKB": 15024
+        },
+        {
+          "type": "Tab",
+          "cpu": 11.99568724259658,
+          "memoryKB": 130080
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.2871265444229565,
+          "memoryKB": 17984
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.8092590094457979,
+          "memoryKB": 54464
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1177,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 29 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.17224999624461276,
+          "memoryKB": 66496
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.6669288590693947,
+          "memoryKB": 46336
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0013634457322233373,
+          "memoryKB": 13904
+        },
+        {
+          "type": "Tab",
+          "cpu": 9.309131413798475,
+          "memoryKB": 130512
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.28903300299758317,
+          "memoryKB": 17024
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7582373794533679,
+          "memoryKB": 54368
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1207,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 29 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.14547022651306993,
+          "memoryKB": 66832
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.6708065643570666,
+          "memoryKB": 47536
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0015521184703608188,
+          "memoryKB": 14656
+        },
+        {
+          "type": "Tab",
+          "cpu": 9.066790482961217,
+          "memoryKB": 129056
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.27406612311871575,
+          "memoryKB": 17520
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7817291758807563,
+          "memoryKB": 54112
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1237,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.09903495200431844,
+          "memoryKB": 49408
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.8489298659737554,
+          "memoryKB": 48128
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0004553860488112739,
+          "memoryKB": 13856
+        },
+        {
+          "type": "Tab",
+          "cpu": 10.872205970402142,
+          "memoryKB": 132608
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.2589584978304972,
+          "memoryKB": 16992
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7440494536676645,
+          "memoryKB": 52816
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1268,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 28 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.11574077875562772,
+          "memoryKB": 50288
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.67588199356853,
+          "memoryKB": 48400
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00038920295176773684,
+          "memoryKB": 13840
+        },
+        {
+          "type": "Tab",
+          "cpu": 9.588683667723998,
+          "memoryKB": 130560
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.2799149337318801,
+          "memoryKB": 17040
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7532985204754357,
+          "memoryKB": 53072
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1298,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 26 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10195889557556588,
+          "memoryKB": 50784
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.4596083673216302,
+          "memoryKB": 48400
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0003667750851625432,
+          "memoryKB": 13840
+        },
+        {
+          "type": "Tab",
+          "cpu": 8.789209884829491,
+          "memoryKB": 135936
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.26973573795009015,
+          "memoryKB": 17200
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.6639258594360387,
+          "memoryKB": 53136
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1328,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 27 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10232960738471487,
+          "memoryKB": 51440
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.772375613627121,
+          "memoryKB": 49504
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0003162909973061329,
+          "memoryKB": 13952
+        },
+        {
+          "type": "Tab",
+          "cpu": 12.041142343886094,
+          "memoryKB": 149584
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.2715811028394323,
+          "memoryKB": 17360
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.704820429951727,
+          "memoryKB": 52544
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1358,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 28 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10304987778750938,
+          "memoryKB": 54976
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.955648307163008,
+          "memoryKB": 50576
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0003200923704164521,
+          "memoryKB": 14640
+        },
+        {
+          "type": "Tab",
+          "cpu": 14.383782133655762,
+          "memoryKB": 151328
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3162858052600905,
+          "memoryKB": 17488
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7757785771087695,
+          "memoryKB": 57488
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1388,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 26 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10522653367710298,
+          "memoryKB": 55024
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.8962686780391023,
+          "memoryKB": 50880
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00029887899563336957,
+          "memoryKB": 13952
+        },
+        {
+          "type": "Tab",
+          "cpu": 13.877183557005733,
+          "memoryKB": 169936
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.30564972725995465,
+          "memoryKB": 17360
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.761649685896236,
+          "memoryKB": 54480
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1418,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 28 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10777704944427192,
+          "memoryKB": 49840
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.989552039460925,
+          "memoryKB": 48128
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00039544395340830276,
+          "memoryKB": 13120
+        },
+        {
+          "type": "Tab",
+          "cpu": 13.148387650591308,
+          "memoryKB": 137376
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.2978839539830148,
+          "memoryKB": 16960
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.8081104064848577,
+          "memoryKB": 49648
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1448,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 26 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.1303160070025217,
+          "memoryKB": 60672
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.6300949219949845,
+          "memoryKB": 45216
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0008663180950006656,
+          "memoryKB": 13056
+        },
+        {
+          "type": "Tab",
+          "cpu": 9.989064375610061,
+          "memoryKB": 128080
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.27739634045342443,
+          "memoryKB": 16960
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7197367703274264,
+          "memoryKB": 53440
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1480,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 27 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.12141687460525909,
+          "memoryKB": 50048
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.272540482207848,
+          "memoryKB": 44704
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0024463590294338984,
+          "memoryKB": 13696
+        },
+        {
+          "type": "Tab",
+          "cpu": 6.350896912692264,
+          "memoryKB": 104816
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.2836846276123417,
+          "memoryKB": 16560
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.4406073323042172,
+          "memoryKB": 51696
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1511,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 27 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.14214006336214324,
+          "memoryKB": 48336
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.5478437736334345,
+          "memoryKB": 46640
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0010421804756106838,
+          "memoryKB": 13680
+        },
+        {
+          "type": "Tab",
+          "cpu": 9.504678118102536,
+          "memoryKB": 123344
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.25855586055311625,
+          "memoryKB": 17072
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7233322954681878,
+          "memoryKB": 52896
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1541,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.30943472027308133,
+          "memoryKB": 66096
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.3360856338296765,
+          "memoryKB": 49216
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0026300586148456464,
+          "memoryKB": 14032
+        },
+        {
+          "type": "Tab",
+          "cpu": 6.889373702515877,
+          "memoryKB": 119840
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.2833025305296461,
+          "memoryKB": 16496
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.9205198851203933,
+          "memoryKB": 55792
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1572,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.2873570117671347,
+          "memoryKB": 50336
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.4639223040097553,
+          "memoryKB": 45120
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0033051626858677675,
+          "memoryKB": 14304
+        },
+        {
+          "type": "Tab",
+          "cpu": 7.331362357878661,
+          "memoryKB": 116816
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.28169535700035314,
+          "memoryKB": 16432
+        },
+        {
+          "type": "Utility",
+          "cpu": 2.0307807475154065,
+          "memoryKB": 53328
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1603,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10474411920779277,
+          "memoryKB": 49984
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.387417768404075,
+          "memoryKB": 47024
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0022027483611763215,
+          "memoryKB": 14832
+        },
+        {
+          "type": "Tab",
+          "cpu": 6.926529474185302,
+          "memoryKB": 125312
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.23981952716256832,
+          "memoryKB": 16592
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.6907126092376414,
+          "memoryKB": 57120
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1633,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10887612228388233,
+          "memoryKB": 52928
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.351279383144434,
+          "memoryKB": 46224
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0019405220340797226,
+          "memoryKB": 14336
+        },
+        {
+          "type": "Tab",
+          "cpu": 6.81052660605577,
+          "memoryKB": 144192
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.23273852983741639,
+          "memoryKB": 16640
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7406041293665264,
+          "memoryKB": 57504
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1664,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.4282961640775927,
+          "memoryKB": 61088
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.5975102391839586,
+          "memoryKB": 46800
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.001697533065413426,
+          "memoryKB": 14288
+        },
+        {
+          "type": "Tab",
+          "cpu": 8.781550082766493,
+          "memoryKB": 138736
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.26091869991862676,
+          "memoryKB": 16432
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.7574180325484614,
+          "memoryKB": 56768
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1694,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.3904962114251309,
+          "memoryKB": 54192
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.6793799609321582,
+          "memoryKB": 48832
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0019047330807725254,
+          "memoryKB": 14096
+        },
+        {
+          "type": "Tab",
+          "cpu": 8.848325455307107,
+          "memoryKB": 127040
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.27354069575837053,
+          "memoryKB": 16480
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.8219236451524718,
+          "memoryKB": 52336
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1724,
+      "status": " Visible  Vision ready  \u21c4 ",
+      "fps": " 1280 \u00d7 720 \u00b7 30 FPS ",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.19582750877250182,
+          "memoryKB": 63232
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.7224382118909616,
+          "memoryKB": 52176
+        },
+        {
+          "type": "Utility",
+          "cpu": 0,
+          "memoryKB": 15344
+        },
+        {
+          "type": "Tab",
+          "cpu": 12.378903828586344,
+          "memoryKB": 183264
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.27219682386910493,
+          "memoryKB": 16784
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.852820446940361,
+          "memoryKB": 53824
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1754,
+      "status": "Invisible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.36541994124968546,
+          "memoryKB": 69168
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.379868089215419,
+          "memoryKB": 52848
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00014439728050038122,
+          "memoryKB": 14544
+        },
+        {
+          "type": "Tab",
+          "cpu": 12.055871613788682,
+          "memoryKB": 186304
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.2986456141006769,
+          "memoryKB": 16576
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.849643442797261,
+          "memoryKB": 56752
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1785,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.22588491660945173,
+          "memoryKB": 68272
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.780875797955365,
+          "memoryKB": 53632
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00025321355021297047,
+          "memoryKB": 14160
+        },
+        {
+          "type": "Tab",
+          "cpu": 14.631214047625836,
+          "memoryKB": 183136
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3260463217518365,
+          "memoryKB": 16544
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.8962691573699317,
+          "memoryKB": 58032
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1815,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.21050272241152462,
+          "memoryKB": 59792
+        },
+        {
+          "type": "GPU",
+          "cpu": 3.0426303665424963,
+          "memoryKB": 54336
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0010730650223458923,
+          "memoryKB": 14032
+        },
+        {
+          "type": "Tab",
+          "cpu": 13.738407701208036,
+          "memoryKB": 161568
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.33655547937428054,
+          "memoryKB": 16528
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.8677511679714425,
+          "memoryKB": 52432
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1845,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.4236773644384791,
+          "memoryKB": 74448
+        },
+        {
+          "type": "GPU",
+          "cpu": 3.0275713213987414,
+          "memoryKB": 56560
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00023660250184233926,
+          "memoryKB": 13808
+        },
+        {
+          "type": "Tab",
+          "cpu": 13.765945267042463,
+          "memoryKB": 182400
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.32515644952878525,
+          "memoryKB": 17984
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.8883755386008787,
+          "memoryKB": 59792
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1875,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.41282978247186863,
+          "memoryKB": 76720
+        },
+        {
+          "type": "GPU",
+          "cpu": 3.016322477415872,
+          "memoryKB": 61984
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0005582199628243807,
+          "memoryKB": 14656
+        },
+        {
+          "type": "Tab",
+          "cpu": 15.871703438496963,
+          "memoryKB": 219552
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.327000538529125,
+          "memoryKB": 18432
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.9112842526632956,
+          "memoryKB": 60880
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1905,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.2116115842478919,
+          "memoryKB": 70752
+        },
+        {
+          "type": "GPU",
+          "cpu": 3.065426189956859,
+          "memoryKB": 59408
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0003396665606596191,
+          "memoryKB": 13744
+        },
+        {
+          "type": "Tab",
+          "cpu": 14.859237026161301,
+          "memoryKB": 194160
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3156274970233442,
+          "memoryKB": 17232
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.992329282342271,
+          "memoryKB": 57136
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1935,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.08765552845270476,
+          "memoryKB": 64672
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.9882742259417876,
+          "memoryKB": 58144
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0004827940845271888,
+          "memoryKB": 13744
+        },
+        {
+          "type": "Tab",
+          "cpu": 14.17090809650449,
+          "memoryKB": 190992
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.31077114786084525,
+          "memoryKB": 17328
+        },
+        {
+          "type": "Utility",
+          "cpu": 2.0237871162647108,
+          "memoryKB": 57568
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1965,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.08318971301147661,
+          "memoryKB": 61584
+        },
+        {
+          "type": "GPU",
+          "cpu": 3.072066988366767,
+          "memoryKB": 53904
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00022314510300078206,
+          "memoryKB": 13744
+        },
+        {
+          "type": "Tab",
+          "cpu": 14.635092799223855,
+          "memoryKB": 193952
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3179842484879755,
+          "memoryKB": 17184
+        },
+        {
+          "type": "Utility",
+          "cpu": 2.263318469764597,
+          "memoryKB": 57056
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1995,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10025351959632231,
+          "memoryKB": 51520
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.9472032718885255,
+          "memoryKB": 48384
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.001004035499671659,
+          "memoryKB": 13600
+        },
+        {
+          "type": "Tab",
+          "cpu": 12.144362825341949,
+          "memoryKB": 152896
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3015507800007907,
+          "memoryKB": 16640
+        },
+        {
+          "type": "Utility",
+          "cpu": 2.0241140104136695,
+          "memoryKB": 54832
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2026,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10566015776976474,
+          "memoryKB": 49744
+        },
+        {
+          "type": "GPU",
+          "cpu": 3.044571862608375,
+          "memoryKB": 57040
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0006804770772507547,
+          "memoryKB": 13568
+        },
+        {
+          "type": "Tab",
+          "cpu": 13.992904423864141,
+          "memoryKB": 168224
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3051086459685988,
+          "memoryKB": 16496
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.8102588587648043,
+          "memoryKB": 57504
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2056,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.10933096391155177,
+          "memoryKB": 49792
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.8402264606153826,
+          "memoryKB": 51984
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0010117537662627284,
+          "memoryKB": 13232
+        },
+        {
+          "type": "Tab",
+          "cpu": 10.344978138042528,
+          "memoryKB": 117056
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.27876081085184445,
+          "memoryKB": 16560
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.6870135667276098,
+          "memoryKB": 49072
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2086,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.04437154704111889,
+          "memoryKB": 47136
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.4254250918321163,
+          "memoryKB": 50704
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0006594221019471521,
+          "memoryKB": 13376
+        },
+        {
+          "type": "Tab",
+          "cpu": 9.523402192881232,
+          "memoryKB": 140384
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.26964296991598674,
+          "memoryKB": 16528
+        },
+        {
+          "type": "Utility",
+          "cpu": 3.9699519578749722,
+          "memoryKB": 150704
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2116,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.05909672647491461,
+          "memoryKB": 51776
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.921811698283882,
+          "memoryKB": 57392
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00047871804095811824,
+          "memoryKB": 14288
+        },
+        {
+          "type": "Tab",
+          "cpu": 15.322038167705712,
+          "memoryKB": 175920
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3386179726429398,
+          "memoryKB": 17200
+        },
+        {
+          "type": "Utility",
+          "cpu": 2.4975746908933942,
+          "memoryKB": 114432
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2146,
+      "status": " Visible  Vision ready  \u21c4 ",
+      "fps": " 1280 \u00d7 720 \u00b7 30 FPS ",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.1591597943012653,
+          "memoryKB": 65888
+        },
+        {
+          "type": "GPU",
+          "cpu": 2.6030866809162463,
+          "memoryKB": 45712
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0006450058629834664,
+          "memoryKB": 12640
+        },
+        {
+          "type": "Tab",
+          "cpu": 10.72909049757856,
+          "memoryKB": 141120
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.2907655920157392,
+          "memoryKB": 16016
+        },
+        {
+          "type": "Utility",
+          "cpu": 4.176428789524202,
+          "memoryKB": 91568
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2177,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.15364552737211082,
+          "memoryKB": 60672
+        },
+        {
+          "type": "GPU",
+          "cpu": 1.710548430398453,
+          "memoryKB": 55216
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0009716134078576434,
+          "memoryKB": 14112
+        },
+        {
+          "type": "Tab",
+          "cpu": 8.41130191311545,
+          "memoryKB": 151312
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.18101204770901505,
+          "memoryKB": 16640
+        },
+        {
+          "type": "Utility",
+          "cpu": 2.462378024401051,
+          "memoryKB": 65168
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2207,
+      "status": "Invisible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.26748987578205446,
+          "memoryKB": 68176
+        },
+        {
+          "type": "GPU",
+          "cpu": 1.2870547380111133,
+          "memoryKB": 53296
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00016300058849433844,
+          "memoryKB": 13312
+        },
+        {
+          "type": "Tab",
+          "cpu": 7.710707421843776,
+          "memoryKB": 175696
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.13881488971142683,
+          "memoryKB": 16192
+        },
+        {
+          "type": "Utility",
+          "cpu": 1.1353438724467997,
+          "memoryKB": 58112
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2237,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.09777465776974527,
+          "memoryKB": 69648
+        },
+        {
+          "type": "GPU",
+          "cpu": 1.1126216581933148,
+          "memoryKB": 57024
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0001745300318616028,
+          "memoryKB": 14224
+        },
+        {
+          "type": "Tab",
+          "cpu": 5.273323960414608,
+          "memoryKB": 195408
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.10367547613650852,
+          "memoryKB": 16800
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.824969131069343,
+          "memoryKB": 62144
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2267,
+      "status": "Invisible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.08031253357777285,
+          "memoryKB": 70368
+        },
+        {
+          "type": "GPU",
+          "cpu": 1.116029062023172,
+          "memoryKB": 62336
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00018621937932672604,
+          "memoryKB": 14416
+        },
+        {
+          "type": "Tab",
+          "cpu": 6.4897745154255455,
+          "memoryKB": 225456
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.10420034862261672,
+          "memoryKB": 16896
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.8373849993572725,
+          "memoryKB": 62144
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2297,
+      "status": " Visible  Vision ready  \u21c4 ",
+      "fps": " 1280 \u00d7 720 \u00b7 30 FPS ",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.405059639486061,
+          "memoryKB": 86432
+        },
+        {
+          "type": "GPU",
+          "cpu": 1.0337546119736924,
+          "memoryKB": 58224
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0004232315461464851,
+          "memoryKB": 14752
+        },
+        {
+          "type": "Tab",
+          "cpu": 5.898360147499213,
+          "memoryKB": 217824
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.11241966346350274,
+          "memoryKB": 16432
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.8230037016781405,
+          "memoryKB": 59392
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2327,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 29 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.18310929007842278,
+          "memoryKB": 86256
+        },
+        {
+          "type": "GPU",
+          "cpu": 1.20137203106783,
+          "memoryKB": 59744
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00043117177106833586,
+          "memoryKB": 15440
+        },
+        {
+          "type": "Tab",
+          "cpu": 6.734865281798159,
+          "memoryKB": 228528
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.10745130943040983,
+          "memoryKB": 16704
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.9111526250425922,
+          "memoryKB": 61136
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2357,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 29 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.1250118307857708,
+          "memoryKB": 86304
+        },
+        {
+          "type": "GPU",
+          "cpu": 1.202514608101954,
+          "memoryKB": 60304
+        },
+        {
+          "type": "Utility",
+          "cpu": 9.789556038384791e-05,
+          "memoryKB": 15456
+        },
+        {
+          "type": "Tab",
+          "cpu": 6.730579528073065,
+          "memoryKB": 235760
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.10549851155414303,
+          "memoryKB": 16896
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.8795716436726789,
+          "memoryKB": 61296
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2387,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 29 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.08454037496177573,
+          "memoryKB": 87680
+        },
+        {
+          "type": "GPU",
+          "cpu": 1.1043888605715213,
+          "memoryKB": 56944
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00014954792536953668,
+          "memoryKB": 15440
+        },
+        {
+          "type": "Tab",
+          "cpu": 5.5132154876797,
+          "memoryKB": 211440
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.11352312150893074,
+          "memoryKB": 16560
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.8914102531930692,
+          "memoryKB": 60848
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2417,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.021695888539565708,
+          "memoryKB": 84832
+        },
+        {
+          "type": "GPU",
+          "cpu": 1.1845063876648092,
+          "memoryKB": 61168
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00012121295732024294,
+          "memoryKB": 15216
+        },
+        {
+          "type": "Tab",
+          "cpu": 5.307227894689961,
+          "memoryKB": 198832
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.12010032462730907,
+          "memoryKB": 16896
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.885564732449906,
+          "memoryKB": 59664
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2447,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.03581315575170337,
+          "memoryKB": 84576
+        },
+        {
+          "type": "GPU",
+          "cpu": 1.133700453469803,
+          "memoryKB": 58416
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00010017975274656846,
+          "memoryKB": 14480
+        },
+        {
+          "type": "Tab",
+          "cpu": 5.515012780919915,
+          "memoryKB": 204160
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.11439809024781794,
+          "memoryKB": 16688
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.907873813266051,
+          "memoryKB": 59200
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2477,
+      "status": "Visible\nVision ready\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 30 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.01955328522016392,
+          "memoryKB": 81712
+        },
+        {
+          "type": "GPU",
+          "cpu": 1.141583431818268,
+          "memoryKB": 61712
+        },
+        {
+          "type": "Utility",
+          "cpu": 9.996779704031342e-05,
+          "memoryKB": 13696
+        },
+        {
+          "type": "Tab",
+          "cpu": 5.335669835989849,
+          "memoryKB": 202448
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.1042189067723837,
+          "memoryKB": 16816
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.8858585068268319,
+          "memoryKB": 59616
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2507,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.12788566492810466,
+          "memoryKB": 71344
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.35215497760043624,
+          "memoryKB": 49120
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0021878763388505688,
+          "memoryKB": 13856
+        },
+        {
+          "type": "Tab",
+          "cpu": 1.4322000942115647,
+          "memoryKB": 71648
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.04243610771648495,
+          "memoryKB": 16896
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.3371050910878233,
+          "memoryKB": 37104
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2537,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.008601323381400112,
+          "memoryKB": 70144
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.010879368523305715,
+          "memoryKB": 47072
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00039942796589577514,
+          "memoryKB": 13632
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.012690637499139977,
+          "memoryKB": 76768
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.002810174906883935,
+          "memoryKB": 17760
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.022504260194134037,
+          "memoryKB": 54784
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2567,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.006372436490534593,
+          "memoryKB": 68496
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.002036559381107179,
+          "memoryKB": 44208
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0014772348243129246,
+          "memoryKB": 14608
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.001054930695259717,
+          "memoryKB": 72576
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0008175407341857303,
+          "memoryKB": 17968
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0056415768068072214,
+          "memoryKB": 52544
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2597,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.005392875566551816,
+          "memoryKB": 68032
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.001655591295409933,
+          "memoryKB": 44224
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00038151479834260644,
+          "memoryKB": 14656
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0014235989828456073,
+          "memoryKB": 71888
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0010920640116444179,
+          "memoryKB": 17936
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.003843047139290188,
+          "memoryKB": 51344
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2627,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.005437287710461976,
+          "memoryKB": 66000
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0012944556382555922,
+          "memoryKB": 41904
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0005085356183344975,
+          "memoryKB": 14560
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.001990825012212337,
+          "memoryKB": 69776
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0006530566332378305,
+          "memoryKB": 17344
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.003174485341041349,
+          "memoryKB": 48016
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2657,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.0053605492160630885,
+          "memoryKB": 66064
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0018909531736532132,
+          "memoryKB": 41568
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00037685809781020876,
+          "memoryKB": 14560
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0014891103062290383,
+          "memoryKB": 69408
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0009594268703685375,
+          "memoryKB": 17344
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0020958313535437713,
+          "memoryKB": 48000
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2687,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.00728574867910301,
+          "memoryKB": 67760
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0013489513496260336,
+          "memoryKB": 38704
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0005418298653223356,
+          "memoryKB": 14560
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0006584422002194707,
+          "memoryKB": 68128
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0007617275811620113,
+          "memoryKB": 17296
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0018866197032464652,
+          "memoryKB": 47488
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2717,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.005992618712989572,
+          "memoryKB": 67856
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0017858329208037074,
+          "memoryKB": 38720
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0003789896027242739,
+          "memoryKB": 14560
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0011136463339778877,
+          "memoryKB": 68176
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0009470574400582607,
+          "memoryKB": 17296
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0038690246932567255,
+          "memoryKB": 47488
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2747,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.005588892977534941,
+          "memoryKB": 67664
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.001355262903177386,
+          "memoryKB": 36848
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00046272229245568244,
+          "memoryKB": 14560
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0007755082919578974,
+          "memoryKB": 66224
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0006684703565675026,
+          "memoryKB": 17104
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0017138681361601137,
+          "memoryKB": 46784
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2777,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.00492034415568577,
+          "memoryKB": 66928
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.001803520645571423,
+          "memoryKB": 35040
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0003990234704439067,
+          "memoryKB": 14256
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0006668436030580339,
+          "memoryKB": 62976
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0011629147227969505,
+          "memoryKB": 17056
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.003828618761971306,
+          "memoryKB": 45216
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2807,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.0053992212061719416,
+          "memoryKB": 66800
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0013463703404800265,
+          "memoryKB": 35040
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0003498148546579247,
+          "memoryKB": 14256
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0009440840073018713,
+          "memoryKB": 63056
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0005892716871803732,
+          "memoryKB": 17056
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.003793411342983721,
+          "memoryKB": 46272
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2837,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.005046306914612405,
+          "memoryKB": 65552
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0016633659777305198,
+          "memoryKB": 34720
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00044645193816614004,
+          "memoryKB": 14256
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0008258529849417057,
+          "memoryKB": 62256
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0010524109130622128,
+          "memoryKB": 16864
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0027320212346017285,
+          "memoryKB": 44032
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2867,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.0068861338393554055,
+          "memoryKB": 65056
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0012389598061615524,
+          "memoryKB": 34496
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0003394124504782659,
+          "memoryKB": 14240
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0007562855743657438,
+          "memoryKB": 61648
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.000587620505931677,
+          "memoryKB": 16848
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0023792169068877532,
+          "memoryKB": 43216
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2897,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.004491108587842536,
+          "memoryKB": 65088
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0018457480378682195,
+          "memoryKB": 34496
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0005243216793379544,
+          "memoryKB": 14240
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0011181910163109462,
+          "memoryKB": 61696
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0011319333918751403,
+          "memoryKB": 16848
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0022617832870615202,
+          "memoryKB": 43216
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2928,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.006973013737203537,
+          "memoryKB": 64048
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.001151070834033943,
+          "memoryKB": 33728
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00041520233921916175,
+          "memoryKB": 14224
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.002539942014527252,
+          "memoryKB": 61520
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.000565542550205436,
+          "memoryKB": 16816
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.004717994133945357,
+          "memoryKB": 42672
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2958,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.004009070144283877,
+          "memoryKB": 64080
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0014576903946899155,
+          "memoryKB": 33744
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0005147718188117813,
+          "memoryKB": 14224
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0010137154281390877,
+          "memoryKB": 61584
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0010486996806988514,
+          "memoryKB": 16816
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0021278020641804078,
+          "memoryKB": 42704
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 2988,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.005103970226632104,
+          "memoryKB": 64112
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0011907114015427022,
+          "memoryKB": 33744
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0003269356891761014,
+          "memoryKB": 14224
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.000632631876883423,
+          "memoryKB": 61616
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0005493360588620375,
+          "memoryKB": 16816
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.003810357114548539,
+          "memoryKB": 42544
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 3018,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.005114672779376653,
+          "memoryKB": 64384
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.001679074158508998,
+          "memoryKB": 33744
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0008920085924664103,
+          "memoryKB": 14624
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0010310979817597934,
+          "memoryKB": 61664
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0009857059560260042,
+          "memoryKB": 16816
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0028534324193432267,
+          "memoryKB": 43216
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 3048,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.005464931174765892,
+          "memoryKB": 64384
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.001259734856171345,
+          "memoryKB": 33776
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00037313169296645425,
+          "memoryKB": 14624
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0011285580353182195,
+          "memoryKB": 61792
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0005788547989961276,
+          "memoryKB": 16816
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0019198002248390067,
+          "memoryKB": 43216
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 3078,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.004078219857032405,
+          "memoryKB": 64432
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0012894314466941044,
+          "memoryKB": 33776
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00042606170912867905,
+          "memoryKB": 14624
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0008354630839432991,
+          "memoryKB": 61824
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0010045536098608982,
+          "memoryKB": 16816
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0027462761677970906,
+          "memoryKB": 42352
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 3108,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.0057511782400097205,
+          "memoryKB": 64048
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0016829304420616096,
+          "memoryKB": 33776
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0003701449062764785,
+          "memoryKB": 14624
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0049034851559259145,
+          "memoryKB": 66224
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0005379388448471121,
+          "memoryKB": 16816
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0020684839391715165,
+          "memoryKB": 42400
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 3138,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.005826366095466258,
+          "memoryKB": 64912
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0013258421696161213,
+          "memoryKB": 33776
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0005034373821669204,
+          "memoryKB": 14624
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0005792236354557153,
+          "memoryKB": 66272
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.001088908101419643,
+          "memoryKB": 16832
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0036015208986651197,
+          "memoryKB": 42400
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 3168,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.005702980384546486,
+          "memoryKB": 65360
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0022079598447702184,
+          "memoryKB": 34400
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0003640360262713721,
+          "memoryKB": 14624
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0006997489300838859,
+          "memoryKB": 66320
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0005393893868894541,
+          "memoryKB": 16832
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0015935922297875692,
+          "memoryKB": 42256
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 3198,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.003781198742038201,
+          "memoryKB": 65024
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0010416141555971805,
+          "memoryKB": 34256
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0003802458222187438,
+          "memoryKB": 14624
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.000917921737226361,
+          "memoryKB": 65664
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0008704436357176226,
+          "memoryKB": 16816
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0031023631402641973,
+          "memoryKB": 40576
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 3228,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.0048250015060168705,
+          "memoryKB": 65008
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0012623720372907116,
+          "memoryKB": 34176
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00032944110262795874,
+          "memoryKB": 14624
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0011865709719876291,
+          "memoryKB": 65632
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0005014500903726347,
+          "memoryKB": 16800
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.001513929214983846,
+          "memoryKB": 40208
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 3258,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.003891807744697412,
+          "memoryKB": 65056
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0010908227247387197,
+          "memoryKB": 34176
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0003277882938445207,
+          "memoryKB": 14624
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0006347514524895868,
+          "memoryKB": 65664
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0008921507229919486,
+          "memoryKB": 16800
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0014073658705771185,
+          "memoryKB": 40208
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 3288,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.004753500213830458,
+          "memoryKB": 65088
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0012124228064435087,
+          "memoryKB": 34176
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00036110268214244195,
+          "memoryKB": 14624
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0006947160232468974,
+          "memoryKB": 65664
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0005743483482791074,
+          "memoryKB": 16800
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0021545339541056696,
+          "memoryKB": 40208
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 3318,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.004136717906273841,
+          "memoryKB": 64640
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0011027951325488117,
+          "memoryKB": 34096
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0004048027665986876,
+          "memoryKB": 14672
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0008266811804950618,
+          "memoryKB": 63408
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0008037761118539168,
+          "memoryKB": 16800
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0015496646660597168,
+          "memoryKB": 37952
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 3348,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.005013868913652906,
+          "memoryKB": 65120
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.00123149685348181,
+          "memoryKB": 33840
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0006988334628715695,
+          "memoryKB": 15248
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0009532953734364082,
+          "memoryKB": 61840
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0005364106557410366,
+          "memoryKB": 16528
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.002415097354535925,
+          "memoryKB": 37008
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 3378,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.00483198872828054,
+          "memoryKB": 63312
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0013131578971041957,
+          "memoryKB": 33296
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0006417941836604548,
+          "memoryKB": 15136
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0007325862946673149,
+          "memoryKB": 57024
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0008350403418192867,
+          "memoryKB": 16496
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.001584286173459778,
+          "memoryKB": 34976
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 3408,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.004343865706963603,
+          "memoryKB": 63168
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0016525897230442875,
+          "memoryKB": 32992
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00048644795966400173,
+          "memoryKB": 15136
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0010157940100688802,
+          "memoryKB": 57040
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.000578073816727877,
+          "memoryKB": 16496
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0029540906738328722,
+          "memoryKB": 34864
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 3438,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.0037520417554930342,
+          "memoryKB": 63184
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0010113158075025172,
+          "memoryKB": 32992
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0003257202324112991,
+          "memoryKB": 15136
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0005843803390828806,
+          "memoryKB": 57056
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0008380422253989705,
+          "memoryKB": 16496
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0017781319805946114,
+          "memoryKB": 34864
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 3468,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.004782374673296716,
+          "memoryKB": 63264
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0013148116779865692,
+          "memoryKB": 32992
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0008704331661923958,
+          "memoryKB": 15168
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0007971338232927068,
+          "memoryKB": 57072
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0005838985793655939,
+          "memoryKB": 16496
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0022314608830487936,
+          "memoryKB": 34864
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 3498,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.004692146072163124,
+          "memoryKB": 63248
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.001151585157594158,
+          "memoryKB": 32992
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0007209377618553405,
+          "memoryKB": 15184
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0007546727487403879,
+          "memoryKB": 57136
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0007621691423752949,
+          "memoryKB": 16496
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0014685384259280547,
+          "memoryKB": 34864
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 3528,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.004501498972502039,
+          "memoryKB": 63232
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0010449940710643283,
+          "memoryKB": 32976
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0004993814334198017,
+          "memoryKB": 15168
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0006843067821524395,
+          "memoryKB": 57152
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0005676873399042566,
+          "memoryKB": 16496
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.002684748784316096,
+          "memoryKB": 34832
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 3558,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.003769484611739253,
+          "memoryKB": 63232
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0013674212955120126,
+          "memoryKB": 32976
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.00031780141068839035,
+          "memoryKB": 15168
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0005993657835327704,
+          "memoryKB": 57216
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0007984601057509387,
+          "memoryKB": 16496
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0021063187396308473,
+          "memoryKB": 34832
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 3588,
+      "status": "Stopped safely\nDevices inactive\n\u21c4",
+      "fps": "1280 \u00d7 720 \u00b7 0 FPS",
+      "processes": [
+        {
+          "type": "Browser",
+          "cpu": 0.004598729721067926,
+          "memoryKB": 63264
+        },
+        {
+          "type": "GPU",
+          "cpu": 0.0009841361090808301,
+          "memoryKB": 32976
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0003960701577437072,
+          "memoryKB": 15168
+        },
+        {
+          "type": "Tab",
+          "cpu": 0.0008600263007287658,
+          "memoryKB": 57216
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.0006159705752147301,
+          "memoryKB": 16496
+        },
+        {
+          "type": "Utility",
+          "cpu": 0.001699229173006152,
+          "memoryKB": 34832
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "completed": true,
+  "durationSeconds": 3600,
+  "postRunAudit": {
+    "continuousCapturePassed": false,
+    "stoppedSamples": 37,
+    "totalSamples": 120,
+    "note": "Original completed flag measured elapsed session time and page errors only. Engine was stopped in 37 samples, including the final one. This is not a passing continuous-camera hour."
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-16",
+  "file": "release/Snap Vanish-0.1.0-arm64.dmg",
+  "architecture": "arm64",
+  "signed": false,
+  "notarized": false,
+  "hdiutilVerify": "VALID",
+  "sha256": "5497539c54e1c53f6f64826f8a6d3d46025822d8165e239d2ff1944b7338651d"
+}

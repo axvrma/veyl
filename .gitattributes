@@ -1,0 +1,3 @@
+# Preserve upstream license and generated runtime bytes, including their whitespace.
+assets/licenses/* -whitespace
+assets/wasm/*.js -whitespace
