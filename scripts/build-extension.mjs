@@ -1,5 +1,5 @@
 import { build } from 'esbuild';
-import { cp, mkdir, readFile, rm } from 'node:fs/promises';
+import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { prepareModels } from './prepare-models.mjs';
 
 await prepareModels();
@@ -31,20 +31,22 @@ await Promise.all(
   ),
 );
 await Promise.all([
-  ...[
-    'manifest.json',
-    'vision.html',
-    'popup.html',
-    'popup.css',
-    'demo.html',
-    'demo.css',
-    'studio.css',
-  ].map((name) => cp(`src/extension/${name}`, `${out}/${name}`)),
+  ...['manifest.json', 'vision.html', 'popup.html', 'popup.css', 'demo.html', 'demo.css'].map(
+    (name) => cp(`src/extension/${name}`, `${out}/${name}`),
+  ),
   ...['models', 'licenses', 'icons'].map((name) =>
     cp(`assets/${name}`, `${out}/${name}`, { recursive: true }),
   ),
   cp('node_modules/@mediapipe/tasks-vision/wasm', `${out}/wasm`, { recursive: true }),
+  cp('shared/design-tokens/tokens.css', `${out}/tokens.css`),
   cp('LICENSE', `${out}/LICENSE`),
   cp('docs/BROWSER-EXTENSION.md', `${out}/INSTALL.md`),
 ]);
+const tokens = await readFile('shared/design-tokens/tokens.css', 'utf8');
+await writeFile(
+  `${out}/studio.css`,
+  tokens.replace(':root', '#snap-vanish-studio') +
+    '\n' +
+    (await readFile('src/extension/studio.css', 'utf8')),
+);
 console.log('Built dist/extension — load this folder as an unpacked Chrome extension.');

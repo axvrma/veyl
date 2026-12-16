@@ -29,3 +29,7 @@ A shared sample processor runs in an AudioWorklet. If site policy blocks the wor
 `pnpm build` type-checks browser source, verifies the checked-in model manifest, compiles JavaScript into `dist/extension`, and copies the pinned dependency’s WASM alongside the model/static assets. Builds never rewrite expected model hashes. `pnpm package` reads the built manifest version and creates the matching ZIP. Former Electron/Angular source, dependencies, application packaging and desktop scripts are removed.
 
 Browser tests share a fresh-profile fixture and a generated tone with deterministic cleanup. The original GPU pixel, cancellation/restart and permission/warm-up/watchdog checks now run in the browser suite. No test needs a desktop executable or application installer.
+
+## Independent marketing site
+
+The VEYL website lives in the isolated `website` workspace and is statically prerendered with Angular. Only its lazy illustrative demo imports the graphics compositor and GLSL; it does not import camera/audio/MediaPipe processing. Extension builds only copy shared brand tokens/assets and never compile Angular. Website builds validate the committed extension ZIP without compiling the extension or preparing models. See WEBSITE.md for release and Netlify details.

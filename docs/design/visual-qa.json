@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-16T15:40:11.678Z",
+  "viewports": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "width": 1280,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "brokenImages": []
+    }
+  ],
+  "errors": []
+}

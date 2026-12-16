@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-16T15:35:47.295Z",
+  "extensionId": "hgkkkmginklcdbfinfkkbnomdpingoic",
+  "version": "0.2.0",
+  "source": "Actual installed extension in a fresh Chrome for Testing profile. Camera and microphone were never enabled. Panel captured on a locally fulfilled Meet URL, not an authenticated meeting.",
+  "popup": {
+    "x": 0,
+    "y": 0,
+    "width": 331,
+    "height": 340.9765625
+  },
+  "controls": {
+    "x": 938,
+    "y": 353.5,
+    "width": 322,
+    "height": 906.5
+  }
+}

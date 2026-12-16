@@ -180,7 +180,7 @@ export class Compositor {
         : 0;
   }
   draw(
-    video: HTMLVideoElement,
+    video: HTMLVideoElement | HTMLCanvasElement,
     progress: number,
     safe: boolean,
     now: number,

@@ -1,0 +1,5 @@
+{
+  "at": "2026-12-16T15:40:08.688Z",
+  "passed": true,
+  "method": "Built in a temporary tree with website sources/assets/downloads, shared CSS and compositor/shaders only. No extension source, extension output, model directory, release directory or extension build scripts. Dependencies reused through node_modules symlinks."
+}

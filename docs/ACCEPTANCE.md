@@ -4,7 +4,7 @@ This version targets browser calls; it does not claim FaceTime, native Teams or 
 
 | Requirement                   | Evidence / status                                                                                                                                                                                       |
 | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Extension-only repository     | Electron/Angular app, native integration, application packaging, obsolete scripts and dependencies removed                                                                                              |
+| Extension runtime isolation   | Desktop/native application removed; new Angular website is isolated from the extension runtime                                                                                                          |
 | Install without Apple account | Unpacked Chrome Manifest V3 extension and ZIP build; no native component                                                                                                                                |
 | Per-tab opt-in                | Engine starts only after Enable; early pre-join requests queue for a per-tab choice. Regular-camera choice passes through; switching back requires reload. Unrelated sites/screen sharing are untouched |
 | Process outgoing camera/audio | Installed-extension fixture requests real MediaStreams from the intercepted API; video comes from the composited canvas and audio from the gated destination                                            |

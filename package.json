@@ -1,9 +1,9 @@
 {
-  "name": "snap-vanish",
+  "name": "veyl",
   "version": "0.2.0",
   "private": true,
   "description": "Local browser-call effects for Teams Web and Google Meet.",
-  "author": "Snap Vanish",
+  "author": "Abhishek Verma",
   "license": "MIT",
   "type": "module",
   "engines": {
@@ -21,7 +21,16 @@
     "test:e2e": "playwright test",
     "test:extension": "pnpm test:e2e",
     "test:physical": "node scripts/check-extension-physical.mjs",
-    "format": "prettier --write \"src/**/*.{ts,css,html,json}\" \"tests/**/*.ts\" \"scripts/*.mjs\" \"*.ts\" \"*.json\" \"*.md\" \"docs/*.md\""
+    "format": "prettier --write \"src/**/*.{ts,css,html,json}\" \"tests/**/*.ts\" \"scripts/*.mjs\" \"*.ts\" \"*.json\" \"*.md\" \"docs/*.md\"",
+    "build:website": "pnpm --filter @veyl/website build",
+    "dev:website": "pnpm --filter @veyl/website dev",
+    "preview:website": "node website/scripts/preview.mjs",
+    "release:website": "pnpm package && node scripts/prepare-website-release.mjs",
+    "test:website": "playwright test --config playwright.website.config.ts",
+    "capture:website": "node scripts/capture-website.mjs",
+    "audit:website": "node scripts/audit-website.mjs",
+    "brand": "node website/scripts/brand.mjs",
+    "test:website:isolation": "node scripts/check-website-isolation.mjs"
   },
   "dependencies": {
     "@mediapipe/tasks-vision": "1.4.0"

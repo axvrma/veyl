@@ -45,7 +45,7 @@ if (media?.getUserMedia) {
     private timer: ReturnType<typeof setInterval>;
     constructor(private base: string) {
       this.root.id = 'snap-vanish-studio';
-      this.root.setAttribute('aria-label', 'Snap Vanish studio');
+      this.root.setAttribute('aria-label', 'VEYL studio');
       const node = (
         tag: string,
         attributes: Record<string, string> = {},
@@ -61,12 +61,12 @@ if (media?.getUserMedia) {
       const label = (text: string, child: Node) => node('label', {}, text, child);
       const camera = node(
         'select',
-        { 'data-camera': '', 'aria-label': 'Snap Vanish camera' },
+        { 'data-camera': '', 'aria-label': 'VEYL camera' },
         node('option', { value: '' }, 'System default camera'),
       );
       const microphone = node(
         'select',
-        { 'data-microphone': '', 'aria-label': 'Snap Vanish microphone' },
+        { 'data-microphone': '', 'aria-label': 'VEYL microphone' },
         node('option', { value: '' }, 'System default microphone'),
       );
       const start = button('start', 'Enable for this tab');
@@ -74,14 +74,24 @@ if (media?.getUserMedia) {
       const off = button('off', 'Use regular camera');
       off.className = 'sv-link';
       const minimize = button('minimize', '−');
-      minimize.setAttribute('aria-label', 'Minimize Snap Vanish');
+      minimize.setAttribute('aria-label', 'Minimize VEYL');
       this.root.append(
-        node('header', {}, node('strong', {}, '✦ snap vanish'), minimize),
+        node(
+          'header',
+          {},
+          node(
+            'strong',
+            {},
+            node('img', { src: base + 'icons/32.png', alt: '', width: '24', height: '24' }),
+            'VEYL',
+          ),
+          minimize,
+        ),
         node(
           'div',
           { class: 'sv-body' },
-          node('p', { class: 'sv-tagline' }, "Don't leave the meeting. Vanish."),
-          node('canvas', { 'aria-label': 'Snap Vanish processed preview' }),
+          node('p', { class: 'sv-tagline' }, 'Control your presence.'),
+          node('canvas', { 'aria-label': 'VEYL processed preview' }),
           node(
             'p',
             { 'data-status': '', role: 'status' },
@@ -101,7 +111,7 @@ if (media?.getUserMedia) {
           label(
             'Effect duration',
             node('input', {
-              'aria-label': 'Snap Vanish effect duration',
+              'aria-label': 'VEYL effect duration',
               'data-duration': '',
               type: 'range',
               min: '800',
@@ -113,7 +123,7 @@ if (media?.getUserMedia) {
           label(
             'Snap sensitivity',
             node('input', {
-              'aria-label': 'Snap Vanish sensitivity',
+              'aria-label': 'VEYL sensitivity',
               'data-sensitivity': '',
               type: 'range',
               min: '0.1',
@@ -290,7 +300,7 @@ if (media?.getUserMedia) {
       if (this.startingPromise && this.starting) await this.startingPromise;
       if (!this.engine.active || !this.output || !this.engine.audio.outputStream)
         throw new DOMException(
-          'Snap Vanish is protecting this tab. Enable its engine before requesting camera/microphone.',
+          'VEYL is protecting this tab. Enable its engine before requesting camera/microphone.',
           'NotReadableError',
         );
       if (!constraints.video && !constraints.audio) throw new TypeError('Request video or audio.');
@@ -311,7 +321,7 @@ if (media?.getUserMedia) {
           )
         )
           throw new DOMException(
-            'Choose inputs in Snap Vanish before enabling; stop and rejoin to change devices.',
+            'Choose inputs in VEYL before enabling; stop and rejoin to change devices.',
             'OverconstrainedError',
           );
       }
@@ -353,15 +363,13 @@ if (media?.getUserMedia) {
         this.engine.error ||
         this.message ||
         (mode === 'choice'
-          ? 'Choose Snap Vanish or the regular camera before your call starts.'
+          ? 'Choose VEYL or the regular camera before your call starts.'
           : this.engine.calibrating
             ? `Empty-room capture · ${this.engine.calibrationSeconds}s · step away`
             : `${this.engine.machine.state.toLowerCase()} · ${this.engine.ready ? 'room captured' : 'capture an empty room'} · ${Math.round(this.engine.outputFps)} FPS`);
       this.button('start').disabled = active || this.starting;
       this.button('stop').disabled = !active && !this.starting;
-      this.button('start').textContent = rawUsed
-        ? 'Reload tab to use Snap Vanish'
-        : 'Enable for this tab';
+      this.button('start').textContent = rawUsed ? 'Reload tab to use VEYL' : 'Enable for this tab';
       this.button('off').textContent = this.armed ? 'Turn off for this tab' : 'Use regular camera';
       this.button('calibrate').disabled =
         !active || !this.engine.visionReady || this.engine.calibrating;
@@ -377,11 +385,11 @@ if (media?.getUserMedia) {
         select.disabled = active || this.starting;
       this.root.querySelector('[data-detail]')!.textContent = active
         ? this.engine.warning ||
-          'Your call receives processed video and audio. Use its mute normally; Snap Vanish never unmutes it.'
+          'Your call receives processed video and audio. Use its mute normally; VEYL never unmutes it.'
         : mode === 'choice'
-          ? 'Camera requests wait for your choice. Enable Snap Vanish to process them, or choose the regular camera.'
+          ? 'Camera requests wait for your choice. Enable VEYL to process them, or choose the regular camera.'
           : rawUsed
-            ? 'Regular capture is in use. Reload this tab to switch to Snap Vanish safely.'
+            ? 'Regular capture is in use. Reload this tab to switch to VEYL safely.'
             : 'Stopping ends outgoing tracks. Processing errors never fall back to the regular camera.';
       this.root.querySelector('[data-diagnostics]')!.textContent =
         `${this.leases.size} outgoing tracks · ${this.engine.audio.processor}\nCamera ${this.engine.actualResolution} · ${this.engine.cameraFps.toFixed(1)} FPS\nHands ${this.engine.handDelegate}: ${this.engine.handMs.toFixed(1)} ms · segmentation: ${this.engine.segmentMs.toFixed(1)} ms\nInput ${this.engine.audio.inputLevel.toFixed(4)} · output ${this.engine.audio.outputLevel.toFixed(4)} · ${Math.round(this.engine.outputFps)} FPS`;

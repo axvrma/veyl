@@ -20,7 +20,7 @@ document.querySelector<HTMLButtonElement>('#connect')!.onclick = async () => {
       studio?.dataset.armed !== 'true' ||
       !['VISIBLE', 'INVISIBLE', 'VANISHING', 'REAPPEARING'].includes(studio.dataset.state || '')
     )
-      throw new Error('Enable Snap Vanish in the panel before connecting this demo.');
+      throw new Error('Enable VEYL in the panel before connecting this demo.');
     stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: true });
     video.srcObject = stream;
     await video.play();
